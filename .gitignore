@@ -1,0 +1,64 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/.next-build/
+/out/
+
+# production
+/build
+
+# demo recordings, presentation assets, and live screenshots
+/demo-output/
+
+# evaluation outputs and Python cache
+eval/sim/
+eval/results-sim/
+eval/results/
+eval/pred-mock/
+eval/results-mock/
+eval/runs/
+eval/cache/
+__pycache__/
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+eval/sim/
+eval/results*/
+eval/pred-live/
+eval/media/out/
+__pycache__/
+infra/node_modules/
+infra/cdk.out/
+infra/build/
+
+# Authtest local env (Cognito mode; no API key)
+.env.authtest
+.next-authtest/
+
