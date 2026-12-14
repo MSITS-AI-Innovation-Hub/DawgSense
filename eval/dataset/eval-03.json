@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1",
+  "caseId": "eval-03",
+  "title": "Parking garage mirror damage (synthetic)",
+  "synthetic": true,
+  "statements": [
+    {
+      "statementId": "E03-S1",
+      "kind": "video",
+      "title": "Interview, Jonas Weber",
+      "speakerLabel": "Jonas Weber",
+      "audioCondition": "accented",
+      "segments": [
+        {
+          "segmentId": "E03-S1-seg-0",
+          "startSec": 0.5,
+          "endSec": 3.19,
+          "speaker": "Speaker 1",
+          "text": "What happened when you reached level three?"
+        },
+        {
+          "segmentId": "E03-S1-seg-1",
+          "startSec": 3.59,
+          "endSec": 10.9,
+          "speaker": "Speaker 2",
+          "text": "When I reached level three I called security first and then I went to look at the damaged car."
+        },
+        {
+          "segmentId": "E03-S1-seg-2",
+          "startSec": 11.3,
+          "endSec": 12.45,
+          "speaker": "Speaker 1",
+          "text": "What was damaged?"
+        },
+        {
+          "segmentId": "E03-S1-seg-3",
+          "startSec": 12.85,
+          "endSec": 22.47,
+          "speaker": "Speaker 2",
+          "text": "The driver side mirror was broken and there was a long scratch on the silver sedan. A man in a yellow vest was already there."
+        },
+        {
+          "segmentId": "E03-S1-seg-4",
+          "startSec": 22.87,
+          "endSec": 25.18,
+          "speaker": "Speaker 1",
+          "text": "Did you see who did it?"
+        },
+        {
+          "segmentId": "E03-S1-seg-5",
+          "startSec": 25.58,
+          "endSec": 30.2,
+          "speaker": "Speaker 2",
+          "text": "No. Amara told me she saw two teenagers running toward the stairwell."
+        }
+      ]
+    },
+    {
+      "statementId": "E03-S2",
+      "kind": "video",
+      "title": "Interview, Amara Cole",
+      "speakerLabel": "Amara Cole",
+      "audioCondition": "low_bitrate",
+      "segments": [
+        {
+          "segmentId": "E03-S2-seg-0",
+          "startSec": 0.5,
+          "endSec": 2.42,
+          "speaker": "Speaker 1",
+          "text": "Tell me what you saw."
+        },
+        {
+          "segmentId": "E03-S2-seg-1",
+          "startSec": 2.82,
+          "endSec": 9.74,
+          "speaker": "Speaker 2",
+          "text": "I was parking on level three when I looked over and saw one person running toward the stairwell."
+        },
+        {
+          "segmentId": "E03-S2-seg-2",
+          "startSec": 10.14,
+          "endSec": 11.68,
+          "speaker": "Speaker 1",
+          "text": "Did you call anyone?"
+        },
+        {
+          "segmentId": "E03-S2-seg-3",
+          "startSec": 12.08,
+          "endSec": 17.46,
+          "speaker": "Speaker 2",
+          "text": "Jonas Weber went to look at the damaged car first, then he called security."
+        },
+        {
+          "segmentId": "E03-S2-seg-4",
+          "startSec": 17.86,
+          "endSec": 20.17,
+          "speaker": "Speaker 1",
+          "text": "What did the car look like?"
+        },
+        {
+          "segmentId": "E03-S2-seg-5",
+          "startSec": 20.57,
+          "endSec": 22.49,
+          "speaker": "Speaker 2",
+          "text": "It was a silver sedan."
+        },
+        {
+          "segmentId": "E03-S2-seg-6",
+          "startSec": 22.89,
+          "endSec": 23.66,
+          "speaker": "Speaker 1",
+          "text": "Anything else?"
+        },
+        {
+          "segmentId": "E03-S2-seg-7",
+          "startSec": 24.06,
+          "endSec": 26.37,
+          "speaker": "Speaker 2",
+          "text": "The passenger side mirror was broken."
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "E03-c01",
+      "statementId": "E03-S1",
+      "segmentId": "E03-S1-seg-1",
+      "category": "location",
+      "text": "level three",
+      "normalized": "level 3"
+    },
+    {
+      "claimId": "E03-c02",
+      "statementId": "E03-S1",
+      "segmentId": "E03-S1-seg-1",
+      "category": "sequence",
+      "text": "I called security first and then I went to look at the damaged car",
+      "normalized": "called security before inspected car"
+    },
+    {
+      "claimId": "E03-c03",
+      "statementId": "E03-S1",
+      "segmentId": "E03-S1-seg-3",
+      "category": "object",
+      "text": "The driver side mirror was broken",
+      "normalized": "driver side mirror broken"
+    },
+    {
+      "claimId": "E03-c04",
+      "statementId": "E03-S1",
+      "segmentId": "E03-S1-seg-3",
+      "category": "object",
+      "text": "a long scratch on the silver sedan",
+      "normalized": "long scratch on silver sedan"
+    },
+    {
+      "claimId": "E03-c05",
+      "statementId": "E03-S1",
+      "segmentId": "E03-S1-seg-3",
+      "category": "person",
+      "text": "A man in a yellow vest",
+      "normalized": "man in yellow vest"
+    },
+    {
+      "claimId": "E03-c06",
+      "statementId": "E03-S1",
+      "segmentId": "E03-S1-seg-5",
+      "category": "person",
+      "text": "Amara told me she saw two teenagers",
+      "normalized": "amara reported two teenagers"
+    },
+    {
+      "claimId": "E03-c07",
+      "statementId": "E03-S2",
+      "segmentId": "E03-S2-seg-1",
+      "category": "location",
+      "text": "level three",
+      "normalized": "level 3"
+    },
+    {
+      "claimId": "E03-c08",
+      "statementId": "E03-S2",
+      "segmentId": "E03-S2-seg-1",
+      "category": "person",
+      "text": "one person running toward the stairwell",
+      "normalized": "one person"
+    },
+    {
+      "claimId": "E03-c09",
+      "statementId": "E03-S2",
+      "segmentId": "E03-S2-seg-3",
+      "category": "sequence",
+      "text": "Jonas Weber went to look at the damaged car first, then he called security",
+      "normalized": "jonas inspected car before called security"
+    },
+    {
+      "claimId": "E03-c10",
+      "statementId": "E03-S2",
+      "segmentId": "E03-S2-seg-5",
+      "category": "object",
+      "text": "a silver sedan",
+      "normalized": "silver sedan"
+    },
+    {
+      "claimId": "E03-c11",
+      "statementId": "E03-S2",
+      "segmentId": "E03-S2-seg-7",
+      "category": "object",
+      "text": "The passenger side mirror was broken",
+      "normalized": "passenger side mirror broken"
+    }
+  ],
+  "pairs": [
+    {
+      "pairId": "E03-P01",
+      "claimA": "E03-c02",
+      "claimB": "E03-c09",
+      "label": "potential_contradiction",
+      "note": "Called security first versus looked at the car first. Same person, opposite order."
+    },
+    {
+      "pairId": "E03-P02",
+      "claimA": "E03-c03",
+      "claimB": "E03-c11",
+      "label": "potential_contradiction",
+      "note": "Driver side mirror versus passenger side mirror."
+    },
+    {
+      "pairId": "E03-P03",
+      "claimA": "E03-c04",
+      "claimB": "E03-c10",
+      "label": "consistent",
+      "note": "Silver sedan in both. The scratch is extra detail."
+    },
+    {
+      "pairId": "E03-P04",
+      "claimA": "E03-c06",
+      "claimB": "E03-c08",
+      "label": "potential_contradiction",
+      "note": "Two teenagers (reported) versus one person (first hand)."
+    },
+    {
+      "pairId": "E03-P05",
+      "claimA": "E03-c01",
+      "claimB": "E03-c07",
+      "label": "consistent",
+      "note": "Level three in both."
+    },
+    {
+      "pairId": "E03-P06",
+      "claimA": "E03-c05",
+      "claimB": "E03-c08",
+      "label": "unrelated",
+      "note": "A man in a yellow vest at the car versus a person running away. Different people."
+    }
+  ]
+}

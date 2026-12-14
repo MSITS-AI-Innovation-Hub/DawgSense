@@ -1,0 +1,23 @@
+{
+  "name": "trustory-infra",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AWS CDK app that deploys the TruStory backend into one AWS account and region.",
+  "scripts": {
+    "synth": "cdk synth --quiet",
+    "diff": "cdk diff",
+    "deploy": "cdk deploy --require-approval broadening",
+    "destroy": "cdk destroy",
+    "test": "python -m pytest -q tests"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.200.0",
+    "constructs": "^10.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "aws-cdk": "^2.1000.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

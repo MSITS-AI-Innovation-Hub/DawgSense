@@ -1,0 +1,52 @@
+{
+  "claims": [
+    {
+      "id": "clm-hs-1",
+      "statementId": "STM-001",
+      "segmentId": "STM-001-seg-0",
+      "category": "location",
+      "text": "I was at Harbor Street around nine.",
+      "normalized": "harbor street ~21:00",
+      "startSec": 0
+    },
+    {
+      "id": "clm-hs-2",
+      "statementId": "STM-002",
+      "segmentId": "STM-002-seg-0",
+      "category": "location",
+      "text": "He said he stayed on River Avenue until ten.",
+      "normalized": "river avenue ~22:00",
+      "startSec": 12
+    }
+  ],
+  "flags": [
+    {
+      "id": "flg-hs-1",
+      "caseId": "case-harbor",
+      "label": "potential_contradiction",
+      "confidence": 0.86,
+      "topic": "Where the subject was at 9 PM",
+      "category": "location",
+      "explanation": "One statement places the subject on Harbor Street near nine; another places them on River Avenue until ten.",
+      "a": {
+        "statementId": "STM-001",
+        "segmentId": "STM-001-seg-0",
+        "startSec": 0,
+        "endSec": 4.2,
+        "speaker": "Speaker 1",
+        "excerpt": "I was at Harbor Street around nine.",
+        "highlightPhrases": ["Harbor Street", "nine"]
+      },
+      "b": {
+        "statementId": "STM-002",
+        "segmentId": "STM-002-seg-0",
+        "startSec": 12,
+        "endSec": 18,
+        "speaker": "Speaker 1",
+        "excerpt": "He said he stayed on River Avenue until ten.",
+        "highlightPhrases": ["River Avenue", "ten"]
+      },
+      "claimIds": ["clm-hs-1", "clm-hs-2"]
+    }
+  ]
+}

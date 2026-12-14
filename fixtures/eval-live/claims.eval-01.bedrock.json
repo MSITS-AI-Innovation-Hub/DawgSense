@@ -1,0 +1,175 @@
+{
+  "claims": [
+    {
+      "id": "E01-c01",
+      "statement_id": "E01-S1",
+      "segment_id": "E01-S1-seg-1",
+      "category": "time",
+      "text": "around 9:30 PM",
+      "normalized": "~21:30",
+      "start_sec": 3.98
+    },
+    {
+      "id": "E01-c02",
+      "statement_id": "E01-S1",
+      "segment_id": "E01-S1-seg-1",
+      "category": "action",
+      "text": "walked straight home",
+      "normalized": "walked home",
+      "start_sec": 3.98
+    },
+    {
+      "id": "E01-c03",
+      "statement_id": "E01-S1",
+      "segment_id": "E01-S1-seg-1",
+      "category": "location",
+      "text": "along Mill Road",
+      "normalized": "mill road",
+      "start_sec": 3.98
+    },
+    {
+      "id": "E01-c04",
+      "statement_id": "E01-S1",
+      "segment_id": "E01-S1-seg-3",
+      "category": "action",
+      "text": "I did not stop anywhere",
+      "normalized": "did not stop on the way",
+      "start_sec": 14.01
+    },
+    {
+      "id": "E01-c05",
+      "statement_id": "E01-S1",
+      "segment_id": "E01-S1-seg-3",
+      "category": "time",
+      "text": "home by 10:00 PM",
+      "normalized": "<=22:00",
+      "start_sec": 14.01
+    },
+    {
+      "id": "E01-c06",
+      "statement_id": "E01-S1",
+      "segment_id": "E01-S1-seg-3",
+      "category": "action",
+      "text": "watched television until midnight",
+      "normalized": "watched tv until 00:00",
+      "start_sec": 14.01
+    },
+    {
+      "id": "E01-c07",
+      "statement_id": "E01-S1",
+      "segment_id": "E01-S1-seg-5",
+      "category": "object",
+      "text": "a gray duffel bag",
+      "normalized": "gray duffel bag",
+      "start_sec": 23.27
+    },
+    {
+      "id": "E01-c08",
+      "statement_id": "E01-S2",
+      "segment_id": "E01-S2-seg-1",
+      "category": "time",
+      "text": "about 10:15 PM",
+      "normalized": "~22:15",
+      "start_sec": 3.59
+    },
+    {
+      "id": "E01-c09",
+      "statement_id": "E01-S2",
+      "segment_id": "E01-S2-seg-1",
+      "category": "location",
+      "text": "near the pharmacy side door",
+      "normalized": "pharmacy side door",
+      "start_sec": 3.59
+    },
+    {
+      "id": "E01-c10",
+      "statement_id": "E01-S2",
+      "segment_id": "E01-S2-seg-1",
+      "category": "person",
+      "text": "Eli Navarro",
+      "normalized": "eli navarro",
+      "start_sec": 3.59
+    },
+    {
+      "id": "E01-c11",
+      "statement_id": "E01-S2",
+      "segment_id": "E01-S2-seg-3",
+      "category": "object",
+      "text": "a dark hooded jacket",
+      "normalized": "dark hooded jacket",
+      "start_sec": 15.16
+    },
+    {
+      "id": "E01-c12",
+      "statement_id": "E01-S2",
+      "segment_id": "E01-S2-seg-5",
+      "category": "object",
+      "text": "a black bag",
+      "normalized": "black bag",
+      "start_sec": 26.35
+    },
+    {
+      "id": "E01-c13",
+      "statement_id": "E01-S2",
+      "segment_id": "E01-S2-seg-7",
+      "category": "person",
+      "text": "Eli was by himself",
+      "normalized": "eli alone",
+      "start_sec": 31.38
+    },
+    {
+      "id": "E01-c14",
+      "statement_id": "E01-S3",
+      "segment_id": "E01-S3-seg-0",
+      "category": "time",
+      "text": "from about 9:45 PM until 11:00 PM",
+      "normalized": "~21:45 to 23:00",
+      "start_sec": 0
+    },
+    {
+      "id": "E01-c15",
+      "statement_id": "E01-S3",
+      "segment_id": "E01-S3-seg-0",
+      "category": "location",
+      "text": "my porch on Mill Road",
+      "normalized": "porch on mill road",
+      "start_sec": 0
+    },
+    {
+      "id": "E01-c16",
+      "statement_id": "E01-S3",
+      "segment_id": "E01-S3-seg-1",
+      "category": "time",
+      "text": "A little after ten o'clock",
+      "normalized": ">22:00",
+      "start_sec": 0
+    },
+    {
+      "id": "E01-c17",
+      "statement_id": "E01-S3",
+      "segment_id": "E01-S3-seg-1",
+      "category": "action",
+      "text": "walking quickly toward the pharmacy",
+      "normalized": "walked toward pharmacy",
+      "start_sec": 0
+    },
+    {
+      "id": "E01-c18",
+      "statement_id": "E01-S3",
+      "segment_id": "E01-S3-seg-1",
+      "category": "object",
+      "text": "a bag",
+      "normalized": "bag",
+      "start_sec": 0
+    },
+    {
+      "id": "E01-c19",
+      "statement_id": "E01-S3",
+      "segment_id": "E01-S3-seg-2",
+      "category": "action",
+      "text": "a car drove away",
+      "normalized": "car drove away",
+      "start_sec": 0
+    }
+  ]
+}

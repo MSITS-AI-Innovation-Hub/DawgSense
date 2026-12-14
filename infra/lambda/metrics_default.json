@@ -1,0 +1,86 @@
+{
+  "transcriptionAccuracy": 0,
+  "diarizationErrorRate": 1,
+  "precision": 1,
+  "recall": 0.6667,
+  "f1": 0.8,
+  "falseFlags": 0,
+  "missedInconsistencies": 3,
+  "attributionCoverage": 1,
+  "claimRecall": 1,
+  "recallIncludingNeedsReview": 0.7778,
+  "f1IncludingNeedsReview": 0.875,
+  "precisionIncludingNeedsReview": 1,
+  "confusionMatrix": [
+    [0, 0, 0],
+    [0, 6, 0],
+    [0, 0, 0]
+  ],
+  "byAudioCondition": [
+    { "condition": "clean", "precision": 1, "recall": 1, "f1": 1 },
+    { "condition": "noisy", "precision": 1, "recall": 0.75, "f1": 0.8571 },
+    { "condition": "low_bitrate", "precision": 1, "recall": 0.3333, "f1": 0.5 }
+  ],
+  "perCase": [
+    {
+      "caseId": "eval-01",
+      "role": "tuning",
+      "precision": 1,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "recallIncludingNeedsReview": 0.8,
+      "f1IncludingNeedsReview": 0.7273,
+      "claimRecall": 1,
+      "falseFlags": 0,
+      "missedInconsistencies": 1
+    },
+    {
+      "caseId": "eval-02",
+      "role": "held_out",
+      "precision": 1,
+      "recall": 0.75,
+      "f1": 0.8571,
+      "recallIncludingNeedsReview": 1,
+      "f1IncludingNeedsReview": 1,
+      "claimRecall": 1,
+      "falseFlags": 0,
+      "missedInconsistencies": 1
+    },
+    {
+      "caseId": "eval-03",
+      "role": "held_out",
+      "precision": 1,
+      "recall": 0.3333,
+      "f1": 0.5,
+      "recallIncludingNeedsReview": 0.3333,
+      "f1IncludingNeedsReview": 0.5,
+      "claimRecall": 1,
+      "falseFlags": 0,
+      "missedInconsistencies": 2
+    },
+    {
+      "caseId": "eval-04",
+      "role": "held_out",
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "recallIncludingNeedsReview": 1,
+      "f1IncludingNeedsReview": 1,
+      "claimRecall": 1,
+      "falseFlags": 0,
+      "missedInconsistencies": 0
+    }
+  ],
+  "source": "model",
+  "dataset": "Claude Haiku 4.5, synthetic eval set (4 cases, 32 labeled pairs), single human labeler, eval-01 used for tuning",
+  "evaluated": {
+    "transcription": false,
+    "diarization": false,
+    "comparison": true,
+    "attribution": true
+  },
+  "scope": "Frozen pipeline (statement compare, verify-v2, timeline). Held-out micro-average on eval-02 to eval-04 (9 possible contradiction pairs). Headline recall is possible contradiction only; inclusive recall also counts needs review. Claim recall uses span overlap 0.5. Claim extraction and comparison only. Transcription and diarization not evaluated.",
+  "conditionsTested": ["clean", "noisy", "low_bitrate"],
+  "conditionsNotTested": ["accented"],
+  "runDate": "2026-12-03"
+}

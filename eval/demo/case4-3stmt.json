@@ -1,0 +1,396 @@
+{
+  "schemaVersion": "1",
+  "caseId": "case4-3stmt",
+  "title": "Bike shop inventory shortage (synthetic, three statements)",
+  "synthetic": true,
+  "statements": [
+    {
+      "statementId": "E04-S1",
+      "kind": "video",
+      "title": "Interview, Rosa Delgado",
+      "speakerLabel": "Rosa Delgado",
+      "role": "Witness",
+      "audioCondition": "clean",
+      "segments": [
+        {
+          "segmentId": "E04-S1-seg-0",
+          "startSec": 0.5,
+          "endSec": 2.81,
+          "speaker": "Speaker 1",
+          "text": "When did you notice the shortage?"
+        },
+        {
+          "segmentId": "E04-S1-seg-1",
+          "startSec": 3.21,
+          "endSec": 12.44,
+          "speaker": "Speaker 2",
+          "text": "I counted the stock on Monday morning at about 8:00 AM and found twelve road bikes missing, then I phoned Ibrahim around 8:30 AM."
+        },
+        {
+          "segmentId": "E04-S1-seg-2",
+          "startSec": 12.84,
+          "endSec": 13.99,
+          "speaker": "Speaker 1",
+          "text": "Who had keys?"
+        },
+        {
+          "segmentId": "E04-S1-seg-3",
+          "startSec": 14.39,
+          "endSec": 18.62,
+          "speaker": "Speaker 2",
+          "text": "Only two people have keys, me and my manager, Ibrahim Sy."
+        },
+        {
+          "segmentId": "E04-S1-seg-4",
+          "startSec": 19.02,
+          "endSec": 20.94,
+          "speaker": "Speaker 1",
+          "text": "Was the back door locked?"
+        },
+        {
+          "segmentId": "E04-S1-seg-5",
+          "startSec": 21.34,
+          "endSec": 24.8,
+          "speaker": "Speaker 2",
+          "text": "Yes, the back door was locked when I arrived."
+        }
+      ]
+    },
+    {
+      "statementId": "E04-S2",
+      "kind": "written",
+      "title": "Written statement, Ibrahim Sy",
+      "speakerLabel": "Ibrahim Sy",
+      "role": "Witness",
+      "audioCondition": null,
+      "segments": [
+        {
+          "segmentId": "E04-S2-seg-0",
+          "startSec": 0,
+          "endSec": 0,
+          "speaker": "Author",
+          "text": "I closed the shop on Saturday at around 6:00 PM and I locked both the front door and the back door."
+        },
+        {
+          "segmentId": "E04-S2-seg-1",
+          "startSec": 0,
+          "endSec": 0,
+          "speaker": "Author",
+          "text": "On Monday Rosa Delgado called me at roughly 8:30 AM to say that ten road bikes were missing."
+        },
+        {
+          "segmentId": "E04-S2-seg-2",
+          "startSec": 0,
+          "endSec": 0,
+          "speaker": "Author",
+          "text": "I am one of three people with keys. The third key belongs to the part time mechanic, Tomas Quill."
+        }
+      ]
+    },
+    {
+      "statementId": "E04-S3",
+      "kind": "video",
+      "title": "Interview, Tomas Quill",
+      "speakerLabel": "Tomas Quill",
+      "role": "Suspect",
+      "audioCondition": "clean",
+      "segments": [
+        {
+          "segmentId": "E04-S3-seg-0",
+          "startSec": 0.5,
+          "endSec": 2.5,
+          "speaker": "Speaker 1",
+          "text": "When did you last go to the shop?"
+        },
+        {
+          "segmentId": "E04-S3-seg-1",
+          "startSec": 2.9,
+          "endSec": 10.2,
+          "speaker": "Speaker 2",
+          "text": "I came by on Sunday afternoon. The shop had closed Saturday evening, so I was only picking up a spare wrench."
+        },
+        {
+          "segmentId": "E04-S3-seg-2",
+          "startSec": 10.6,
+          "endSec": 12.2,
+          "speaker": "Speaker 1",
+          "text": "Did you still have a key?"
+        },
+        {
+          "segmentId": "E04-S3-seg-3",
+          "startSec": 12.6,
+          "endSec": 18.0,
+          "speaker": "Speaker 2",
+          "text": "I gave my key back to Ibrahim weeks ago. Rosa and Ibrahim are the staff."
+        },
+        {
+          "segmentId": "E04-S3-seg-4",
+          "startSec": 18.4,
+          "endSec": 20.2,
+          "speaker": "Speaker 1",
+          "text": "Was the back door locked?"
+        },
+        {
+          "segmentId": "E04-S3-seg-5",
+          "startSec": 20.6,
+          "endSec": 26.5,
+          "speaker": "Speaker 2",
+          "text": "No, the back door was unlocked when I came by Sunday. I also stopped for coffee that morning on my way over."
+        },
+        {
+          "segmentId": "E04-S3-seg-6",
+          "startSec": 26.9,
+          "endSec": 28.5,
+          "speaker": "Speaker 1",
+          "text": "Did you notice anything missing?"
+        },
+        {
+          "segmentId": "E04-S3-seg-7",
+          "startSec": 28.9,
+          "endSec": 33.0,
+          "speaker": "Speaker 2",
+          "text": "I only saw eight bikes on the floor, but I did not count carefully."
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claimId": "E04-c01",
+      "statementId": "E04-S1",
+      "segmentId": "E04-S1-seg-1",
+      "category": "time",
+      "text": "about 8:00 AM",
+      "normalized": "~08:00"
+    },
+    {
+      "claimId": "E04-c02",
+      "statementId": "E04-S1",
+      "segmentId": "E04-S1-seg-1",
+      "category": "time",
+      "text": "around 8:30 AM",
+      "normalized": "~08:30"
+    },
+    {
+      "claimId": "E04-c03",
+      "statementId": "E04-S1",
+      "segmentId": "E04-S1-seg-1",
+      "category": "object",
+      "text": "twelve road bikes",
+      "normalized": "12 road bikes"
+    },
+    {
+      "claimId": "E04-c04",
+      "statementId": "E04-S1",
+      "segmentId": "E04-S1-seg-3",
+      "category": "person",
+      "text": "Only two people have keys, me and my manager, Ibrahim Sy",
+      "normalized": "2 keyholders: rosa, ibrahim"
+    },
+    {
+      "claimId": "E04-c05",
+      "statementId": "E04-S1",
+      "segmentId": "E04-S1-seg-5",
+      "category": "action",
+      "text": "the back door was locked when I arrived",
+      "normalized": "found back door locked"
+    },
+    {
+      "claimId": "E04-c06",
+      "statementId": "E04-S2",
+      "segmentId": "E04-S2-seg-0",
+      "category": "time",
+      "text": "around 6:00 PM",
+      "normalized": "~18:00"
+    },
+    {
+      "claimId": "E04-c07",
+      "statementId": "E04-S2",
+      "segmentId": "E04-S2-seg-0",
+      "category": "action",
+      "text": "locked both the front door and the back door",
+      "normalized": "locked front and back doors"
+    },
+    {
+      "claimId": "E04-c08",
+      "statementId": "E04-S2",
+      "segmentId": "E04-S2-seg-1",
+      "category": "time",
+      "text": "roughly 8:30 AM",
+      "normalized": "~08:30"
+    },
+    {
+      "claimId": "E04-c09",
+      "statementId": "E04-S2",
+      "segmentId": "E04-S2-seg-1",
+      "category": "object",
+      "text": "ten road bikes",
+      "normalized": "10 road bikes"
+    },
+    {
+      "claimId": "E04-c10",
+      "statementId": "E04-S2",
+      "segmentId": "E04-S2-seg-2",
+      "category": "person",
+      "text": "one of three people with keys",
+      "normalized": "3 keyholders incl ibrahim"
+    },
+    {
+      "claimId": "E04-c11",
+      "statementId": "E04-S2",
+      "segmentId": "E04-S2-seg-2",
+      "category": "person",
+      "text": "The third key belongs to the part time mechanic, Tomas Quill",
+      "normalized": "tomas quill has third key"
+    },
+    {
+      "claimId": "E04-c12",
+      "statementId": "E04-S3",
+      "segmentId": "E04-S3-seg-1",
+      "category": "time",
+      "text": "Sunday afternoon",
+      "normalized": "sunday afternoon"
+    },
+    {
+      "claimId": "E04-c13",
+      "statementId": "E04-S3",
+      "segmentId": "E04-S3-seg-1",
+      "category": "time",
+      "text": "The shop had closed Saturday evening",
+      "normalized": "closed saturday evening"
+    },
+    {
+      "claimId": "E04-c14",
+      "statementId": "E04-S3",
+      "segmentId": "E04-S3-seg-3",
+      "category": "action",
+      "text": "I gave my key back to Ibrahim weeks ago",
+      "normalized": "returned key to ibrahim"
+    },
+    {
+      "claimId": "E04-c15",
+      "statementId": "E04-S3",
+      "segmentId": "E04-S3-seg-3",
+      "category": "person",
+      "text": "Rosa and Ibrahim are the staff",
+      "normalized": "rosa and ibrahim staff"
+    },
+    {
+      "claimId": "E04-c16",
+      "statementId": "E04-S3",
+      "segmentId": "E04-S3-seg-5",
+      "category": "action",
+      "text": "the back door was unlocked when I came by Sunday",
+      "normalized": "back door unlocked sunday"
+    },
+    {
+      "claimId": "E04-c17",
+      "statementId": "E04-S3",
+      "segmentId": "E04-S3-seg-5",
+      "category": "action",
+      "text": "I also stopped for coffee that morning",
+      "normalized": "stopped for coffee"
+    },
+    {
+      "claimId": "E04-c18",
+      "statementId": "E04-S3",
+      "segmentId": "E04-S3-seg-7",
+      "category": "object",
+      "text": "eight bikes",
+      "normalized": "8 bikes"
+    }
+  ],
+  "pairs": [
+    {
+      "pairId": "E04-P01",
+      "claimA": "E04-c03",
+      "claimB": "E04-c09",
+      "label": "potential_contradiction",
+      "note": "Twelve road bikes versus ten road bikes."
+    },
+    {
+      "pairId": "E04-P02",
+      "claimA": "E04-c04",
+      "claimB": "E04-c10",
+      "label": "potential_contradiction",
+      "note": "Two people with keys versus three people with keys."
+    },
+    {
+      "pairId": "E04-P03",
+      "claimA": "E04-c05",
+      "claimB": "E04-c07",
+      "label": "consistent",
+      "note": "Back door found locked is compatible with locking it on Saturday."
+    },
+    {
+      "pairId": "E04-P04",
+      "claimA": "E04-c01",
+      "claimB": "E04-c06",
+      "label": "unrelated",
+      "note": "Monday morning count versus Saturday evening closing. Different events."
+    },
+    {
+      "pairId": "E04-P05",
+      "claimA": "E04-c02",
+      "claimB": "E04-c08",
+      "label": "consistent",
+      "note": "Phone call around 8:30 AM and roughly 8:30 AM."
+    },
+    {
+      "pairId": "E04-P06",
+      "claimA": "E04-c11",
+      "claimB": "E04-c14",
+      "label": "potential_contradiction",
+      "note": "Ibrahim says Tomas still has the third key versus Tomas gave the key back weeks ago."
+    },
+    {
+      "pairId": "E04-P07",
+      "claimA": "E04-c07",
+      "claimB": "E04-c16",
+      "label": "potential_contradiction",
+      "note": "Ibrahim locked the back door Saturday versus Tomas found it unlocked Sunday."
+    },
+    {
+      "pairId": "E04-P08",
+      "claimA": "E04-c05",
+      "claimB": "E04-c16",
+      "label": "potential_contradiction",
+      "note": "Rosa found the back door locked Monday versus Tomas found it unlocked Sunday."
+    },
+    {
+      "pairId": "E04-P09",
+      "claimA": "E04-c03",
+      "claimB": "E04-c18",
+      "label": "potential_contradiction",
+      "note": "Twelve road bikes versus eight bikes."
+    },
+    {
+      "pairId": "E04-P10",
+      "claimA": "E04-c09",
+      "claimB": "E04-c18",
+      "label": "potential_contradiction",
+      "note": "Ten road bikes versus eight bikes."
+    },
+    {
+      "pairId": "E04-P11",
+      "claimA": "E04-c06",
+      "claimB": "E04-c13",
+      "label": "consistent",
+      "note": "Shop closed Saturday evening in Ibrahim and Tomas."
+    },
+    {
+      "pairId": "E04-P12",
+      "claimA": "E04-c04",
+      "claimB": "E04-c15",
+      "label": "consistent",
+      "note": "Rosa and Ibrahim as the staff."
+    },
+    {
+      "pairId": "E04-P13",
+      "claimA": "E04-c17",
+      "claimB": "E04-c01",
+      "label": "unrelated",
+      "note": "Tomas stopped for coffee that morning versus Rosa counted stock Monday morning."
+    }
+  ]
+}

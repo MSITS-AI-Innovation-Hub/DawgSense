@@ -1,0 +1,139 @@
+{
+  "claims": [
+    {
+      "id": "E02-c01",
+      "statement_id": "E02-S1",
+      "segment_id": "E02-S1-seg-1",
+      "category": "time",
+      "text": "4:00 PM",
+      "normalized": "16:00",
+      "start_sec": 2.82
+    },
+    {
+      "id": "E02-c02",
+      "statement_id": "E02-S1",
+      "segment_id": "E02-S1-seg-1",
+      "category": "object",
+      "text": "three pallets",
+      "normalized": "3 pallets",
+      "start_sec": 2.82
+    },
+    {
+      "id": "E02-c03",
+      "statement_id": "E02-S1",
+      "segment_id": "E02-S1-seg-1",
+      "category": "object",
+      "text": "the blue box truck",
+      "normalized": "blue box truck",
+      "start_sec": 2.82
+    },
+    {
+      "id": "E02-c04",
+      "statement_id": "E02-S1",
+      "segment_id": "E02-S1-seg-3",
+      "category": "person",
+      "text": "Only Len and me",
+      "normalized": "len and marta",
+      "start_sec": 12.85
+    },
+    {
+      "id": "E02-c05",
+      "statement_id": "E02-S1",
+      "segment_id": "E02-S1-seg-3",
+      "category": "time",
+      "text": "around 4:30 PM",
+      "normalized": "~16:30",
+      "start_sec": 12.85
+    },
+    {
+      "id": "E02-c06",
+      "statement_id": "E02-S1",
+      "segment_id": "E02-S1-seg-3",
+      "category": "person",
+      "text": "The driver, Hector",
+      "normalized": "hector (driver)",
+      "start_sec": 12.85
+    },
+    {
+      "id": "E02-c07",
+      "statement_id": "E02-S1",
+      "segment_id": "E02-S1-seg-5",
+      "category": "action",
+      "text": "I never touched the forklift",
+      "normalized": "marta did not use forklift",
+      "start_sec": 21.72
+    },
+    {
+      "id": "E02-c08",
+      "statement_id": "E02-S1",
+      "segment_id": "E02-S1-seg-5",
+      "category": "action",
+      "text": "Len drove it the whole time",
+      "normalized": "len drove forklift",
+      "start_sec": 21.72
+    },
+    {
+      "id": "E02-c09",
+      "statement_id": "E02-S2",
+      "segment_id": "E02-S2-seg-0",
+      "category": "time",
+      "text": "at about 3:30 PM",
+      "normalized": "~15:30",
+      "start_sec": 0
+    },
+    {
+      "id": "E02-c10",
+      "statement_id": "E02-S2",
+      "segment_id": "E02-S2-seg-0",
+      "category": "object",
+      "text": "the white box truck",
+      "normalized": "white box truck",
+      "start_sec": 0
+    },
+    {
+      "id": "E02-c11",
+      "statement_id": "E02-S2",
+      "segment_id": "E02-S2-seg-0",
+      "category": "person",
+      "text": "help from Marta Okafor",
+      "normalized": "marta okafor helped",
+      "start_sec": 0
+    },
+    {
+      "id": "E02-c12",
+      "statement_id": "E02-S2",
+      "segment_id": "E02-S2-seg-1",
+      "category": "object",
+      "text": "five pallets of copper fittings",
+      "normalized": "5 pallets copper fittings",
+      "start_sec": 0
+    },
+    {
+      "id": "E02-c13",
+      "statement_id": "E02-S2",
+      "segment_id": "E02-S2-seg-1",
+      "category": "action",
+      "text": "Marta operated the forklift",
+      "normalized": "marta operated forklift",
+      "start_sec": 0
+    },
+    {
+      "id": "E02-c14",
+      "statement_id": "E02-S2",
+      "segment_id": "E02-S2-seg-2",
+      "category": "person",
+      "text": "The driver, Hector Lowe",
+      "normalized": "hector lowe (driver)",
+      "start_sec": 0
+    },
+    {
+      "id": "E02-c15",
+      "statement_id": "E02-S2",
+      "segment_id": "E02-S2-seg-2",
+      "category": "time",
+      "text": "at 5:15 PM",
+      "normalized": "17:15",
+      "start_sec": 0
+    }
+  ]
+}
