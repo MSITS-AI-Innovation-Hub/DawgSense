@@ -1,0 +1,149 @@
+{
+  "flags": [
+    {
+      "id": "E04-P01",
+      "case_id": "eval-04",
+      "label": "potential_contradiction",
+      "confidence": 0.9,
+      "topic": "Twelve road bikes versus ten road bikes.",
+      "category": "object",
+      "explanation": "Twelve road bikes versus ten road bikes.",
+      "a": {
+        "statement_id": "E04-S1",
+        "segment_id": "E04-S1-seg-1",
+        "start_sec": 3.21,
+        "end_sec": 12.44,
+        "speaker": "Speaker 2",
+        "excerpt": "I counted the stock on Monday morning at about 8:00 AM and found twelve road bikes missing, then I phoned Ibrahim around 8:30 AM."
+      },
+      "b": {
+        "statement_id": "E04-S2",
+        "segment_id": "E04-S2-seg-1",
+        "start_sec": 0,
+        "end_sec": 0,
+        "speaker": "Author",
+        "excerpt": "On Monday Rosa Delgado called me at roughly 8:30 AM to say that ten road bikes were missing."
+      },
+      "claim_ids": [
+        "E04-c03",
+        "E04-c09"
+      ]
+    },
+    {
+      "id": "E04-P02",
+      "case_id": "eval-04",
+      "label": "potential_contradiction",
+      "confidence": 0.9,
+      "topic": "Two people with keys versus three people with keys.",
+      "category": "person",
+      "explanation": "Two people with keys versus three people with keys.",
+      "a": {
+        "statement_id": "E04-S1",
+        "segment_id": "E04-S1-seg-3",
+        "start_sec": 14.39,
+        "end_sec": 18.62,
+        "speaker": "Speaker 2",
+        "excerpt": "Only two people have keys, me and my manager, Ibrahim Sy."
+      },
+      "b": {
+        "statement_id": "E04-S2",
+        "segment_id": "E04-S2-seg-2",
+        "start_sec": 0,
+        "end_sec": 0,
+        "speaker": "Author",
+        "excerpt": "I am one of three people with keys. The third key belongs to the part time mechanic, Tomas Quill."
+      },
+      "claim_ids": [
+        "E04-c04",
+        "E04-c10"
+      ]
+    },
+    {
+      "id": "E04-P03",
+      "case_id": "eval-04",
+      "label": "consistent",
+      "confidence": 0.9,
+      "topic": "Back door found locked is compatible with locking it on Saturday.",
+      "category": "action",
+      "explanation": "Back door found locked is compatible with locking it on Saturday.",
+      "a": {
+        "statement_id": "E04-S1",
+        "segment_id": "E04-S1-seg-5",
+        "start_sec": 21.34,
+        "end_sec": 24.8,
+        "speaker": "Speaker 2",
+        "excerpt": "Yes, the back door was locked when I arrived."
+      },
+      "b": {
+        "statement_id": "E04-S2",
+        "segment_id": "E04-S2-seg-0",
+        "start_sec": 0,
+        "end_sec": 0,
+        "speaker": "Author",
+        "excerpt": "I closed the shop on Saturday at around 6:00 PM and I locked both the front door and the back door."
+      },
+      "claim_ids": [
+        "E04-c05",
+        "E04-c07"
+      ]
+    },
+    {
+      "id": "E04-P04",
+      "case_id": "eval-04",
+      "label": "unrelated",
+      "confidence": 0.9,
+      "topic": "Monday morning count versus Saturday evening closing. Different events.",
+      "category": "time",
+      "explanation": "Monday morning count versus Saturday evening closing. Different events.",
+      "a": {
+        "statement_id": "E04-S1",
+        "segment_id": "E04-S1-seg-1",
+        "start_sec": 3.21,
+        "end_sec": 12.44,
+        "speaker": "Speaker 2",
+        "excerpt": "I counted the stock on Monday morning at about 8:00 AM and found twelve road bikes missing, then I phoned Ibrahim around 8:30 AM."
+      },
+      "b": {
+        "statement_id": "E04-S2",
+        "segment_id": "E04-S2-seg-0",
+        "start_sec": 0,
+        "end_sec": 0,
+        "speaker": "Author",
+        "excerpt": "I closed the shop on Saturday at around 6:00 PM and I locked both the front door and the back door."
+      },
+      "claim_ids": [
+        "E04-c01",
+        "E04-c06"
+      ]
+    },
+    {
+      "id": "E04-P05",
+      "case_id": "eval-04",
+      "label": "consistent",
+      "confidence": 0.9,
+      "topic": "Phone call around 8:30 AM and roughly 8:30 AM.",
+      "category": "time",
+      "explanation": "Phone call around 8:30 AM and roughly 8:30 AM.",
+      "a": {
+        "statement_id": "E04-S1",
+        "segment_id": "E04-S1-seg-1",
+        "start_sec": 3.21,
+        "end_sec": 12.44,
+        "speaker": "Speaker 2",
+        "excerpt": "I counted the stock on Monday morning at about 8:00 AM and found twelve road bikes missing, then I phoned Ibrahim around 8:30 AM."
+      },
+      "b": {
+        "statement_id": "E04-S2",
+        "segment_id": "E04-S2-seg-1",
+        "start_sec": 0,
+        "end_sec": 0,
+        "speaker": "Author",
+        "excerpt": "On Monday Rosa Delgado called me at roughly 8:30 AM to say that ten road bikes were missing."
+      },
+      "claim_ids": [
+        "E04-c02",
+        "E04-c08"
+      ]
+    }
+  ]
+}

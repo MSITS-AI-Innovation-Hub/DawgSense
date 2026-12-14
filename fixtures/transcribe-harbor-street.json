@@ -1,0 +1,164 @@
+{
+  "jobName": "harbor-street-stm001",
+  "accountId": "000000000000",
+  "status": "COMPLETED",
+  "results": {
+    "transcripts": [
+      {
+        "transcript": "I was at Harbor Street around nine. I saw [PII] near the corner store. Then I walked home."
+      }
+    ],
+    "speaker_labels": {
+      "speakers": 2,
+      "segments": [
+        {
+          "speaker_label": "spk_0",
+          "start_time": "0.00",
+          "end_time": "4.20",
+          "items": [
+            { "start_time": "0.00", "end_time": "0.30" },
+            { "start_time": "0.35", "end_time": "0.55" }
+          ]
+        },
+        {
+          "speaker_label": "spk_1",
+          "start_time": "4.50",
+          "end_time": "8.80",
+          "items": [
+            { "start_time": "4.50", "end_time": "4.80" }
+          ]
+        },
+        {
+          "speaker_label": "spk_0",
+          "start_time": "9.00",
+          "end_time": "11.20",
+          "items": [
+            { "start_time": "9.00", "end_time": "9.30" }
+          ]
+        }
+      ]
+    },
+    "items": [
+      {
+        "type": "pronunciation",
+        "start_time": "0.00",
+        "end_time": "0.30",
+        "alternatives": [{ "confidence": "0.99", "content": "I" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "0.35",
+        "end_time": "0.55",
+        "alternatives": [{ "confidence": "0.98", "content": "was" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "0.60",
+        "end_time": "0.80",
+        "alternatives": [{ "confidence": "0.97", "content": "at" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "0.85",
+        "end_time": "1.20",
+        "alternatives": [{ "confidence": "0.96", "content": "Harbor" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "1.25",
+        "end_time": "1.60",
+        "alternatives": [{ "confidence": "0.95", "content": "Street" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "1.70",
+        "end_time": "2.10",
+        "alternatives": [{ "confidence": "0.94", "content": "around" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "2.20",
+        "end_time": "2.50",
+        "alternatives": [{ "confidence": "0.93", "content": "nine" }]
+      },
+      {
+        "type": "punctuation",
+        "alternatives": [{ "confidence": "0.00", "content": "." }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "4.50",
+        "end_time": "4.80",
+        "alternatives": [{ "confidence": "0.99", "content": "I" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "4.90",
+        "end_time": "5.20",
+        "alternatives": [{ "confidence": "0.98", "content": "saw" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "5.30",
+        "end_time": "5.80",
+        "alternatives": [{ "confidence": "1.00", "content": "[PII]" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "5.90",
+        "end_time": "6.20",
+        "alternatives": [{ "confidence": "0.97", "content": "near" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "6.30",
+        "end_time": "6.50",
+        "alternatives": [{ "confidence": "0.96", "content": "the" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "6.60",
+        "end_time": "7.00",
+        "alternatives": [{ "confidence": "0.95", "content": "corner" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "7.10",
+        "end_time": "7.50",
+        "alternatives": [{ "confidence": "0.94", "content": "store" }]
+      },
+      {
+        "type": "punctuation",
+        "alternatives": [{ "confidence": "0.00", "content": "." }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "9.00",
+        "end_time": "9.30",
+        "alternatives": [{ "confidence": "0.99", "content": "Then" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "9.40",
+        "end_time": "9.60",
+        "alternatives": [{ "confidence": "0.98", "content": "I" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "9.70",
+        "end_time": "10.10",
+        "alternatives": [{ "confidence": "0.97", "content": "walked" }]
+      },
+      {
+        "type": "pronunciation",
+        "start_time": "10.20",
+        "end_time": "10.60",
+        "alternatives": [{ "confidence": "0.96", "content": "home" }]
+      },
+      {
+        "type": "punctuation",
+        "alternatives": [{ "confidence": "0.00", "content": "." }]
+      }
+    ]
+  }
+}

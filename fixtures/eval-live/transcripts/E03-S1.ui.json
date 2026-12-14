@@ -1,0 +1,56 @@
+[
+  {
+    "id": "E03-S1-seg-0",
+    "statementId": "E03-S1",
+    "startSec": 0.5,
+    "endSec": 3.19,
+    "speaker": "Speaker 1",
+    "text": "What happened when you reached level three?",
+    "confidence": 0.9699999999999999
+  },
+  {
+    "id": "E03-S1-seg-1",
+    "statementId": "E03-S1",
+    "startSec": 3.59,
+    "endSec": 10.9,
+    "speaker": "Speaker 2",
+    "text": "When I reached level three I called security first and then I went to look at the damaged car.",
+    "confidence": 0.97
+  },
+  {
+    "id": "E03-S1-seg-2",
+    "statementId": "E03-S1",
+    "startSec": 11.3,
+    "endSec": 12.45,
+    "speaker": "Speaker 1",
+    "text": "What was damaged?",
+    "confidence": 0.9700000000000001
+  },
+  {
+    "id": "E03-S1-seg-3",
+    "statementId": "E03-S1",
+    "startSec": 12.85,
+    "endSec": 22.47,
+    "speaker": "Speaker 2",
+    "text": "The driver side mirror was broken and there was a long scratch on the silver sedan. A man in a yellow vest was already there.",
+    "confidence": 0.9699999999999998
+  },
+  {
+    "id": "E03-S1-seg-4",
+    "statementId": "E03-S1",
+    "startSec": 22.87,
+    "endSec": 25.18,
+    "speaker": "Speaker 1",
+    "text": "Did you see who did it?",
+    "confidence": 0.9699999999999999
+  },
+  {
+    "id": "E03-S1-seg-5",
+    "statementId": "E03-S1",
+    "startSec": 25.58,
+    "endSec": 30.2,
+    "speaker": "Speaker 2",
+    "text": "No. Amara told me she saw two teenagers running toward the stairwell.",
+    "confidence": 0.9700000000000001
+  }
+]

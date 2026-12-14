@@ -1,0 +1,169 @@
+{
+  "source": "model",
+  "dataset": "synthetic evaluation set v1 (not DPS data)",
+  "gold": {
+    "cases": 1,
+    "pairs": {
+      "potential_contradiction": 5,
+      "unrelated": 5,
+      "consistent": 3
+    },
+    "claims": 19
+  },
+  "counts": {
+    "truePositives": 3,
+    "falseFlags": 3,
+    "falseFlagsOnGoldPairs": 0,
+    "falseFlagsUnlabeled": 3,
+    "missedInconsistencies": 2,
+    "goldPairsWithoutAnyFlag": 7,
+    "flags": 12,
+    "truePositivesInclusive": 4,
+    "falseFlagsInclusive": 6,
+    "missedInconsistenciesInclusive": 1
+  },
+  "transcription": {
+    "wer": 1.0,
+    "referenceWords": 0,
+    "meetsDpsTarget": false
+  },
+  "attribution": {
+    "complete": 12,
+    "grounded": 12,
+    "flags": 12,
+    "ungroundedFlagIds": []
+  },
+  "claimRecall": 1.0,
+  "claimRecallByCase": [
+    {
+      "caseId": "eval-01",
+      "claimRecall": 1.0,
+      "claimsFound": 19,
+      "claimsGold": 19
+    }
+  ],
+  "recallContradictionOnly": {
+    "precision": 0.5,
+    "recall": 0.6,
+    "f1": 0.5455,
+    "truePositives": 3,
+    "falseFlags": 3,
+    "missed": 2
+  },
+  "recallIncludingNeedsReview": {
+    "precision": 0.4,
+    "recall": 0.8,
+    "f1": 0.5333,
+    "truePositives": 4,
+    "falseFlags": 6,
+    "missed": 1
+  },
+  "confusionMatrixAxes": "rows are predicted, columns are actual, order: consistent, potential_contradiction, unrelated",
+  "missed": [
+    {
+      "pairId": "E01-P04",
+      "gold": "potential_contradiction",
+      "predicted": null,
+      "note": "Home by 10:00 PM versus seen walking toward the pharmacy a little after ten.",
+      "caseId": "eval-01"
+    },
+    {
+      "pairId": "E01-P11",
+      "gold": "potential_contradiction",
+      "predicted": "needs_review",
+      "note": "Walked straight home versus walking toward the pharmacy.",
+      "caseId": "eval-01"
+    }
+  ],
+  "falseFlagsOnGold": [],
+  "unmatchedFlags": [
+    {
+      "id": "b50f4159c2",
+      "reason": "could not align to a gold pair by statement pair and span overlap",
+      "label": "potential_contradiction",
+      "category": "person",
+      "a": {
+        "statementId": "E01-S2",
+        "startSec": 31.38,
+        "endSec": 36.76,
+        "excerpt": "No, Eli was by himself. I did not see anyone else on Mill Road."
+      },
+      "b": {
+        "statementId": "E01-S3",
+        "startSec": 0.0,
+        "endSec": 0.0,
+        "excerpt": "On Tuesday evening I sat on my porch on Mill Road from about 9:45 PM until 11:00 PM."
+      },
+      "caseId": "eval-01"
+    },
+    {
+      "id": "2267916bb1",
+      "reason": "could not align to a gold pair by statement pair and span overlap",
+      "label": "potential_contradiction",
+      "category": "person",
+      "a": {
+        "statementId": "E01-S2",
+        "startSec": 31.38,
+        "endSec": 36.76,
+        "excerpt": "No, Eli was by himself. I did not see anyone else on Mill Road."
+      },
+      "b": {
+        "statementId": "E01-S3",
+        "startSec": 0.0,
+        "endSec": 0.0,
+        "excerpt": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag."
+      },
+      "caseId": "eval-01"
+    },
+    {
+      "id": "5ed4a46eac",
+      "reason": "could not align to a gold pair by statement pair and span overlap",
+      "label": "potential_contradiction",
+      "category": "action",
+      "a": {
+        "statementId": "E01-S1",
+        "startSec": 3.98,
+        "endSec": 10.52,
+        "excerpt": "I finished my shift at the diner around 9:30 PM and walked straight home along Mill Road."
+      },
+      "b": {
+        "statementId": "E01-S2",
+        "startSec": 31.38,
+        "endSec": 36.76,
+        "excerpt": "No, Eli was by himself. I did not see anyone else on Mill Road."
+      },
+      "caseId": "eval-01"
+    },
+    {
+      "id": "be27d57015",
+      "reason": "could not align to a gold pair by statement pair and span overlap",
+      "label": "needs_review",
+      "category": "person",
+      "a": {
+        "statementId": "E01-S1",
+        "startSec": 3.98,
+        "endSec": 10.52,
+        "excerpt": "I finished my shift at the diner around 9:30 PM and walked straight home along Mill Road."
+      },
+      "b": {
+        "statementId": "E01-S2",
+        "startSec": 31.38,
+        "endSec": 36.76,
+        "excerpt": "No, Eli was by himself. I did not see anyone else on Mill Road."
+      },
+      "caseId": "eval-01"
+    }
+  ],
+  "notes": [
+    "Unmatched contradiction flags count as false flags until a human adjudicates them. The gold set is not exhaustive.",
+    "Primary precision/recall/F1 use possible contradiction only. Inclusive metrics also count needs_review as a positive prediction.",
+    "Claim recall uses statement-matched span overlap at threshold 0.5 (same rule as flag alignment).",
+    "All numbers describe synthetic data. They are not evidence about performance on real DPS material."
+  ],
+  "warnings": [
+    "eval-01: no predicted transcript for E01-S1, skipped for WER and DER",
+    "eval-01: no predicted transcript for E01-S2, skipped for WER and DER",
+    "Transcription not evaluated (no predicted transcripts). transcriptionAccuracy is reported as 0.",
+    "Diarization not evaluated. diarizationErrorRate is reported as 1."
+  ]
+}

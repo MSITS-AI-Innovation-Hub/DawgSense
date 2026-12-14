@@ -1,0 +1,236 @@
+{
+  "flags": [
+    {
+      "id": "E02-P01",
+      "case_id": "eval-02",
+      "label": "potential_contradiction",
+      "confidence": 0.9,
+      "topic": "Three pallets versus five pallets, same load.",
+      "category": "object",
+      "explanation": "Three pallets versus five pallets, same load.",
+      "a": {
+        "statement_id": "E02-S1",
+        "segment_id": "E02-S1-seg-1",
+        "start_sec": 2.82,
+        "end_sec": 9.74,
+        "speaker": "Speaker 2",
+        "excerpt": "I clocked out at 4:00 PM, then I helped Len load three pallets onto the blue box truck."
+      },
+      "b": {
+        "statement_id": "E02-S2",
+        "segment_id": "E02-S2-seg-1",
+        "start_sec": 0,
+        "end_sec": 0,
+        "speaker": "Author",
+        "excerpt": "We loaded five pallets of copper fittings. Marta operated the forklift while I counted."
+      },
+      "claim_ids": [
+        "E02-c02",
+        "E02-c12"
+      ]
+    },
+    {
+      "id": "E02-P02",
+      "case_id": "eval-02",
+      "label": "potential_contradiction",
+      "confidence": 0.9,
+      "topic": "Blue box truck versus white box truck.",
+      "category": "object",
+      "explanation": "Blue box truck versus white box truck.",
+      "a": {
+        "statement_id": "E02-S1",
+        "segment_id": "E02-S1-seg-1",
+        "start_sec": 2.82,
+        "end_sec": 9.74,
+        "speaker": "Speaker 2",
+        "excerpt": "I clocked out at 4:00 PM, then I helped Len load three pallets onto the blue box truck."
+      },
+      "b": {
+        "statement_id": "E02-S2",
+        "segment_id": "E02-S2-seg-0",
+        "start_sec": 0,
+        "end_sec": 0,
+        "speaker": "Author",
+        "excerpt": "On Friday I started loading the white box truck at about 3:30 PM with help from Marta Okafor."
+      },
+      "claim_ids": [
+        "E02-c03",
+        "E02-c10"
+      ]
+    },
+    {
+      "id": "E02-P03",
+      "case_id": "eval-02",
+      "label": "potential_contradiction",
+      "confidence": 0.9,
+      "topic": "Never touched the forklift versus Marta operated the forklift.",
+      "category": "action",
+      "explanation": "Never touched the forklift versus Marta operated the forklift.",
+      "a": {
+        "statement_id": "E02-S1",
+        "segment_id": "E02-S1-seg-5",
+        "start_sec": 21.72,
+        "end_sec": 26.72,
+        "speaker": "Speaker 2",
+        "excerpt": "I never touched the forklift that day. Len drove it the whole time."
+      },
+      "b": {
+        "statement_id": "E02-S2",
+        "segment_id": "E02-S2-seg-1",
+        "start_sec": 0,
+        "end_sec": 0,
+        "speaker": "Author",
+        "excerpt": "We loaded five pallets of copper fittings. Marta operated the forklift while I counted."
+      },
+      "claim_ids": [
+        "E02-c07",
+        "E02-c13"
+      ]
+    },
+    {
+      "id": "E02-P04",
+      "case_id": "eval-02",
+      "label": "potential_contradiction",
+      "confidence": 0.9,
+      "topic": "Driver arrival about 4:30 PM versus 5:15 PM. Gap larger than hedging.",
+      "category": "time",
+      "explanation": "Driver arrival about 4:30 PM versus 5:15 PM. Gap larger than hedging.",
+      "a": {
+        "statement_id": "E02-S1",
+        "segment_id": "E02-S1-seg-3",
+        "start_sec": 12.85,
+        "end_sec": 19,
+        "speaker": "Speaker 2",
+        "excerpt": "Only Len and me. The driver, Hector, arrived around 4:30 PM and signed for the load."
+      },
+      "b": {
+        "statement_id": "E02-S2",
+        "segment_id": "E02-S2-seg-2",
+        "start_sec": 0,
+        "end_sec": 0,
+        "speaker": "Author",
+        "excerpt": "The driver, Hector Lowe, arrived at 5:15 PM and signed the delivery sheet."
+      },
+      "claim_ids": [
+        "E02-c05",
+        "E02-c15"
+      ]
+    },
+    {
+      "id": "E02-P05",
+      "case_id": "eval-02",
+      "label": "unrelated",
+      "confidence": 0.9,
+      "topic": "Clock out time versus the time loading started. Different events.",
+      "category": "time",
+      "explanation": "Clock out time versus the time loading started. Different events.",
+      "a": {
+        "statement_id": "E02-S1",
+        "segment_id": "E02-S1-seg-1",
+        "start_sec": 2.82,
+        "end_sec": 9.74,
+        "speaker": "Speaker 2",
+        "excerpt": "I clocked out at 4:00 PM, then I helped Len load three pallets onto the blue box truck."
+      },
+      "b": {
+        "statement_id": "E02-S2",
+        "segment_id": "E02-S2-seg-0",
+        "start_sec": 0,
+        "end_sec": 0,
+        "speaker": "Author",
+        "excerpt": "On Friday I started loading the white box truck at about 3:30 PM with help from Marta Okafor."
+      },
+      "claim_ids": [
+        "E02-c01",
+        "E02-c09"
+      ]
+    },
+    {
+      "id": "E02-P06",
+      "case_id": "eval-02",
+      "label": "consistent",
+      "confidence": 0.9,
+      "topic": "Hector the driver and Hector Lowe the driver.",
+      "category": "person",
+      "explanation": "Hector the driver and Hector Lowe the driver.",
+      "a": {
+        "statement_id": "E02-S1",
+        "segment_id": "E02-S1-seg-3",
+        "start_sec": 12.85,
+        "end_sec": 19,
+        "speaker": "Speaker 2",
+        "excerpt": "Only Len and me. The driver, Hector, arrived around 4:30 PM and signed for the load."
+      },
+      "b": {
+        "statement_id": "E02-S2",
+        "segment_id": "E02-S2-seg-2",
+        "start_sec": 0,
+        "end_sec": 0,
+        "speaker": "Author",
+        "excerpt": "The driver, Hector Lowe, arrived at 5:15 PM and signed the delivery sheet."
+      },
+      "claim_ids": [
+        "E02-c06",
+        "E02-c14"
+      ]
+    },
+    {
+      "id": "E02-P07",
+      "case_id": "eval-02",
+      "label": "consistent",
+      "confidence": 0.9,
+      "topic": "Len and Marta loading together in both statements.",
+      "category": "person",
+      "explanation": "Len and Marta loading together in both statements.",
+      "a": {
+        "statement_id": "E02-S1",
+        "segment_id": "E02-S1-seg-3",
+        "start_sec": 12.85,
+        "end_sec": 19,
+        "speaker": "Speaker 2",
+        "excerpt": "Only Len and me. The driver, Hector, arrived around 4:30 PM and signed for the load."
+      },
+      "b": {
+        "statement_id": "E02-S2",
+        "segment_id": "E02-S2-seg-0",
+        "start_sec": 0,
+        "end_sec": 0,
+        "speaker": "Author",
+        "excerpt": "On Friday I started loading the white box truck at about 3:30 PM with help from Marta Okafor."
+      },
+      "claim_ids": [
+        "E02-c04",
+        "E02-c11"
+      ]
+    },
+    {
+      "id": "E02-P08",
+      "case_id": "eval-02",
+      "label": "unrelated",
+      "confidence": 0.9,
+      "topic": "Clock out time versus driver arrival. Different events.",
+      "category": "time",
+      "explanation": "Clock out time versus driver arrival. Different events.",
+      "a": {
+        "statement_id": "E02-S1",
+        "segment_id": "E02-S1-seg-1",
+        "start_sec": 2.82,
+        "end_sec": 9.74,
+        "speaker": "Speaker 2",
+        "excerpt": "I clocked out at 4:00 PM, then I helped Len load three pallets onto the blue box truck."
+      },
+      "b": {
+        "statement_id": "E02-S2",
+        "segment_id": "E02-S2-seg-2",
+        "start_sec": 0,
+        "end_sec": 0,
+        "speaker": "Author",
+        "excerpt": "The driver, Hector Lowe, arrived at 5:15 PM and signed the delivery sheet."
+      },
+      "claim_ids": [
+        "E02-c01",
+        "E02-c15"
+      ]
+    }
+  ]
+}

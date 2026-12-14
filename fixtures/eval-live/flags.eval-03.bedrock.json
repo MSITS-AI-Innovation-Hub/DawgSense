@@ -1,0 +1,178 @@
+{
+  "flags": [
+    {
+      "id": "E03-P01",
+      "case_id": "eval-03",
+      "label": "potential_contradiction",
+      "confidence": 0.9,
+      "topic": "Called security first versus looked at the car first. Same person, opposite order.",
+      "category": "sequence",
+      "explanation": "Called security first versus looked at the car first. Same person, opposite order.",
+      "a": {
+        "statement_id": "E03-S1",
+        "segment_id": "E03-S1-seg-1",
+        "start_sec": 3.59,
+        "end_sec": 10.9,
+        "speaker": "Speaker 2",
+        "excerpt": "When I reached level three I called security first and then I went to look at the damaged car."
+      },
+      "b": {
+        "statement_id": "E03-S2",
+        "segment_id": "E03-S2-seg-3",
+        "start_sec": 12.08,
+        "end_sec": 17.46,
+        "speaker": "Speaker 2",
+        "excerpt": "Jonas Weber went to look at the damaged car first, then he called security."
+      },
+      "claim_ids": [
+        "E03-c02",
+        "E03-c09"
+      ]
+    },
+    {
+      "id": "E03-P02",
+      "case_id": "eval-03",
+      "label": "potential_contradiction",
+      "confidence": 0.9,
+      "topic": "Driver side mirror versus passenger side mirror.",
+      "category": "object",
+      "explanation": "Driver side mirror versus passenger side mirror.",
+      "a": {
+        "statement_id": "E03-S1",
+        "segment_id": "E03-S1-seg-3",
+        "start_sec": 12.85,
+        "end_sec": 22.47,
+        "speaker": "Speaker 2",
+        "excerpt": "The driver side mirror was broken and there was a long scratch on the silver sedan. A man in a yellow vest was already there."
+      },
+      "b": {
+        "statement_id": "E03-S2",
+        "segment_id": "E03-S2-seg-7",
+        "start_sec": 24.06,
+        "end_sec": 26.37,
+        "speaker": "Speaker 2",
+        "excerpt": "The passenger side mirror was broken."
+      },
+      "claim_ids": [
+        "E03-c03",
+        "E03-c11"
+      ]
+    },
+    {
+      "id": "E03-P03",
+      "case_id": "eval-03",
+      "label": "consistent",
+      "confidence": 0.9,
+      "topic": "Silver sedan in both. The scratch is extra detail.",
+      "category": "object",
+      "explanation": "Silver sedan in both. The scratch is extra detail.",
+      "a": {
+        "statement_id": "E03-S1",
+        "segment_id": "E03-S1-seg-3",
+        "start_sec": 12.85,
+        "end_sec": 22.47,
+        "speaker": "Speaker 2",
+        "excerpt": "The driver side mirror was broken and there was a long scratch on the silver sedan. A man in a yellow vest was already there."
+      },
+      "b": {
+        "statement_id": "E03-S2",
+        "segment_id": "E03-S2-seg-5",
+        "start_sec": 20.57,
+        "end_sec": 22.49,
+        "speaker": "Speaker 2",
+        "excerpt": "It was a silver sedan."
+      },
+      "claim_ids": [
+        "E03-c04",
+        "E03-c10"
+      ]
+    },
+    {
+      "id": "E03-P04",
+      "case_id": "eval-03",
+      "label": "potential_contradiction",
+      "confidence": 0.9,
+      "topic": "Two teenagers (reported) versus one person (first hand).",
+      "category": "person",
+      "explanation": "Two teenagers (reported) versus one person (first hand).",
+      "a": {
+        "statement_id": "E03-S1",
+        "segment_id": "E03-S1-seg-5",
+        "start_sec": 25.58,
+        "end_sec": 30.2,
+        "speaker": "Speaker 2",
+        "excerpt": "No. Amara told me she saw two teenagers running toward the stairwell."
+      },
+      "b": {
+        "statement_id": "E03-S2",
+        "segment_id": "E03-S2-seg-1",
+        "start_sec": 2.82,
+        "end_sec": 9.74,
+        "speaker": "Speaker 2",
+        "excerpt": "I was parking on level three when I looked over and saw one person running toward the stairwell."
+      },
+      "claim_ids": [
+        "E03-c06",
+        "E03-c08"
+      ]
+    },
+    {
+      "id": "E03-P05",
+      "case_id": "eval-03",
+      "label": "consistent",
+      "confidence": 0.9,
+      "topic": "Level three in both.",
+      "category": "location",
+      "explanation": "Level three in both.",
+      "a": {
+        "statement_id": "E03-S1",
+        "segment_id": "E03-S1-seg-1",
+        "start_sec": 3.59,
+        "end_sec": 10.9,
+        "speaker": "Speaker 2",
+        "excerpt": "When I reached level three I called security first and then I went to look at the damaged car."
+      },
+      "b": {
+        "statement_id": "E03-S2",
+        "segment_id": "E03-S2-seg-1",
+        "start_sec": 2.82,
+        "end_sec": 9.74,
+        "speaker": "Speaker 2",
+        "excerpt": "I was parking on level three when I looked over and saw one person running toward the stairwell."
+      },
+      "claim_ids": [
+        "E03-c01",
+        "E03-c07"
+      ]
+    },
+    {
+      "id": "E03-P06",
+      "case_id": "eval-03",
+      "label": "unrelated",
+      "confidence": 0.9,
+      "topic": "A man in a yellow vest at the car versus a person running away. Different people.",
+      "category": "person",
+      "explanation": "A man in a yellow vest at the car versus a person running away. Different people.",
+      "a": {
+        "statement_id": "E03-S1",
+        "segment_id": "E03-S1-seg-3",
+        "start_sec": 12.85,
+        "end_sec": 22.47,
+        "speaker": "Speaker 2",
+        "excerpt": "The driver side mirror was broken and there was a long scratch on the silver sedan. A man in a yellow vest was already there."
+      },
+      "b": {
+        "statement_id": "E03-S2",
+        "segment_id": "E03-S2-seg-1",
+        "start_sec": 2.82,
+        "end_sec": 9.74,
+        "speaker": "Speaker 2",
+        "excerpt": "I was parking on level three when I looked over and saw one person running toward the stairwell."
+      },
+      "claim_ids": [
+        "E03-c05",
+        "E03-c08"
+      ]
+    }
+  ]
+}

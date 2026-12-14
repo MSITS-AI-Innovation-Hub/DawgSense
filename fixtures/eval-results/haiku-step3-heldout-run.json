@@ -1,0 +1,204 @@
+{
+  "label": "step3-heldout",
+  "startedAt": "2026-12-03T10:57:29.005545+00:00",
+  "source": "model",
+  "scope": "claim extraction and comparison only; gold transcripts used as input; transcription and diarization not evaluated",
+  "models": {
+    "extract": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "compare": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "embed": "lexical"
+  },
+  "promptVersions": {
+    "extract": "extract-v2",
+    "compare": "compare-v2",
+    "compare_stmt": "compare-stmt-v1",
+    "verify": "verify-v2"
+  },
+  "variant": null,
+  "settings": {
+    "topK": 3,
+    "minSim": 0.12,
+    "divergentAs": "consistent",
+    "region": "us-east-1",
+    "guardrail": false,
+    "extractMaxTokens": 1500,
+    "compareMaxTokens": 800,
+    "maxCallsPerCase": 60,
+    "maxCallsPerRun": 300,
+    "embeddings": "lexical"
+  },
+  "dataset": "synthetic evaluation set v1 (not DPS data)",
+  "cases": {
+    "eval-02": {
+      "turns": 6,
+      "claims": 14,
+      "quotesDropped": 0,
+      "turnsWithoutClaims": 0,
+      "statementCandidates": 6,
+      "lexicalCandidates": 0,
+      "verified": 5,
+      "dropped": 1,
+      "timelineFlags": 0,
+      "flags": 5,
+      "rawLabels": {
+        "needs_review": 1,
+        "possible_contradiction": 4
+      },
+      "usage": {
+        "calls": 7,
+        "cache_hits": 6,
+        "input_tokens": 7439,
+        "output_tokens": 1120,
+        "retries": 0,
+        "run_calls": 7,
+        "est_cost_usd": 0.014343,
+        "by_stage": {
+          "extract": {
+            "calls": 0,
+            "cache_hits": 6,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "est_cost_usd": 0.0
+          },
+          "statement": {
+            "calls": 1,
+            "cache_hits": 0,
+            "input_tokens": 1549,
+            "output_tokens": 588,
+            "est_cost_usd": 0.004938
+          },
+          "verify": {
+            "calls": 6,
+            "cache_hits": 0,
+            "input_tokens": 5890,
+            "output_tokens": 532,
+            "est_cost_usd": 0.009405
+          }
+        },
+        "pipeline": {
+          "statement_candidates": 6,
+          "lexical_candidates": 0,
+          "verified": 5,
+          "dropped": 1,
+          "timeline": 0
+        }
+      }
+    },
+    "eval-03": {
+      "turns": 7,
+      "claims": 12,
+      "quotesDropped": 0,
+      "turnsWithoutClaims": 0,
+      "statementCandidates": 4,
+      "lexicalCandidates": 0,
+      "verified": 1,
+      "dropped": 3,
+      "timelineFlags": 0,
+      "flags": 1,
+      "rawLabels": {
+        "possible_contradiction": 1
+      },
+      "usage": {
+        "calls": 5,
+        "cache_hits": 7,
+        "input_tokens": 5177,
+        "output_tokens": 686,
+        "retries": 0,
+        "run_calls": 12,
+        "est_cost_usd": 0.009468,
+        "by_stage": {
+          "extract": {
+            "calls": 0,
+            "cache_hits": 7,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "est_cost_usd": 0.0
+          },
+          "statement": {
+            "calls": 1,
+            "cache_hits": 0,
+            "input_tokens": 1354,
+            "output_tokens": 366,
+            "est_cost_usd": 0.003502
+          },
+          "verify": {
+            "calls": 4,
+            "cache_hits": 0,
+            "input_tokens": 3823,
+            "output_tokens": 320,
+            "est_cost_usd": 0.005965
+          }
+        },
+        "pipeline": {
+          "statement_candidates": 4,
+          "lexical_candidates": 0,
+          "verified": 1,
+          "dropped": 3,
+          "timeline": 0
+        }
+      }
+    },
+    "eval-04": {
+      "turns": 6,
+      "claims": 12,
+      "quotesDropped": 0,
+      "turnsWithoutClaims": 0,
+      "statementCandidates": 5,
+      "lexicalCandidates": 0,
+      "verified": 5,
+      "dropped": 0,
+      "timelineFlags": 0,
+      "flags": 5,
+      "rawLabels": {
+        "possible_contradiction": 5
+      },
+      "usage": {
+        "calls": 6,
+        "cache_hits": 6,
+        "input_tokens": 6283,
+        "output_tokens": 856,
+        "retries": 0,
+        "run_calls": 18,
+        "est_cost_usd": 0.011619,
+        "by_stage": {
+          "extract": {
+            "calls": 0,
+            "cache_hits": 6,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "est_cost_usd": 0.0
+          },
+          "statement": {
+            "calls": 1,
+            "cache_hits": 0,
+            "input_tokens": 1450,
+            "output_tokens": 458,
+            "est_cost_usd": 0.004114
+          },
+          "verify": {
+            "calls": 5,
+            "cache_hits": 0,
+            "input_tokens": 4833,
+            "output_tokens": 398,
+            "est_cost_usd": 0.007505
+          }
+        },
+        "pipeline": {
+          "statement_candidates": 5,
+          "lexical_candidates": 0,
+          "verified": 5,
+          "dropped": 0,
+          "timeline": 0
+        }
+      }
+    }
+  },
+  "seconds": 25.1,
+  "usageTotal": {
+    "run_calls": 18,
+    "input_tokens": 18899,
+    "output_tokens": 2662,
+    "cache_hits": 19,
+    "est_cost_usd": 0.03543
+  }
+}

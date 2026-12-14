@@ -1,0 +1,74 @@
+[
+  {
+    "id": "E03-S2-seg-0",
+    "statementId": "E03-S2",
+    "startSec": 0.5,
+    "endSec": 2.42,
+    "speaker": "Speaker 1",
+    "text": "Tell me what you saw.",
+    "confidence": 0.97
+  },
+  {
+    "id": "E03-S2-seg-1",
+    "statementId": "E03-S2",
+    "startSec": 2.82,
+    "endSec": 9.74,
+    "speaker": "Speaker 2",
+    "text": "I was parking on level three when I looked over and saw one person running toward the stairwell.",
+    "confidence": 0.9700000000000001
+  },
+  {
+    "id": "E03-S2-seg-2",
+    "statementId": "E03-S2",
+    "startSec": 10.14,
+    "endSec": 11.68,
+    "speaker": "Speaker 1",
+    "text": "Did you call anyone?",
+    "confidence": 0.97
+  },
+  {
+    "id": "E03-S2-seg-3",
+    "statementId": "E03-S2",
+    "startSec": 12.08,
+    "endSec": 17.46,
+    "speaker": "Speaker 2",
+    "text": "Jonas Weber went to look at the damaged car first, then he called security.",
+    "confidence": 0.9700000000000001
+  },
+  {
+    "id": "E03-S2-seg-4",
+    "statementId": "E03-S2",
+    "startSec": 17.86,
+    "endSec": 20.17,
+    "speaker": "Speaker 1",
+    "text": "What did the car look like?",
+    "confidence": 0.9699999999999999
+  },
+  {
+    "id": "E03-S2-seg-5",
+    "statementId": "E03-S2",
+    "startSec": 20.57,
+    "endSec": 22.49,
+    "speaker": "Speaker 2",
+    "text": "It was a silver sedan.",
+    "confidence": 0.97
+  },
+  {
+    "id": "E03-S2-seg-6",
+    "statementId": "E03-S2",
+    "startSec": 22.89,
+    "endSec": 23.66,
+    "speaker": "Speaker 1",
+    "text": "Anything else?",
+    "confidence": 0.97
+  },
+  {
+    "id": "E03-S2-seg-7",
+    "statementId": "E03-S2",
+    "startSec": 24.06,
+    "endSec": 26.37,
+    "speaker": "Speaker 2",
+    "text": "The passenger side mirror was broken.",
+    "confidence": 0.9699999999999999
+  }
+]

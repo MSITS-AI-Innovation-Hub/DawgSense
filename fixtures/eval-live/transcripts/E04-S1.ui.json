@@ -1,0 +1,56 @@
+[
+  {
+    "id": "E04-S1-seg-0",
+    "statementId": "E04-S1",
+    "startSec": 0.5,
+    "endSec": 2.81,
+    "speaker": "Speaker 1",
+    "text": "When did you notice the shortage?",
+    "confidence": 0.9699999999999999
+  },
+  {
+    "id": "E04-S1-seg-1",
+    "statementId": "E04-S1",
+    "startSec": 3.21,
+    "endSec": 12.44,
+    "speaker": "Speaker 2",
+    "text": "I counted the stock on Monday morning at about 8:00 AM and found twelve road bikes missing, then I phoned Ibrahim around 8:30 AM.",
+    "confidence": 0.9699999999999998
+  },
+  {
+    "id": "E04-S1-seg-2",
+    "statementId": "E04-S1",
+    "startSec": 12.84,
+    "endSec": 13.99,
+    "speaker": "Speaker 1",
+    "text": "Who had keys?",
+    "confidence": 0.9700000000000001
+  },
+  {
+    "id": "E04-S1-seg-3",
+    "statementId": "E04-S1",
+    "startSec": 14.39,
+    "endSec": 18.62,
+    "speaker": "Speaker 2",
+    "text": "Only two people have keys, me and my manager, Ibrahim Sy.",
+    "confidence": 0.97
+  },
+  {
+    "id": "E04-S1-seg-4",
+    "statementId": "E04-S1",
+    "startSec": 19.02,
+    "endSec": 20.94,
+    "speaker": "Speaker 1",
+    "text": "Was the back door locked?",
+    "confidence": 0.97
+  },
+  {
+    "id": "E04-S1-seg-5",
+    "statementId": "E04-S1",
+    "startSec": 21.34,
+    "endSec": 24.8,
+    "speaker": "Speaker 2",
+    "text": "Yes, the back door was locked when I arrived.",
+    "confidence": 0.9699999999999999
+  }
+]

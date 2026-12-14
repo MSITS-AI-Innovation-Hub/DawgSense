@@ -1,0 +1,171 @@
+{
+  "step": "2b",
+  "caseId": "eval-01",
+  "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "promptVersions": {
+    "extract": "extract-v2",
+    "compare": "compare-v2",
+    "compare_stmt": "compare-stmt-v1",
+    "verify": "verify-v2"
+  },
+  "metrics": {
+    "precision": 1.0,
+    "recallContradictionOnly": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "truePositives": 4,
+      "falseFlags": 0,
+      "missed": 1
+    },
+    "recallIncludingNeedsReview": {
+      "precision": 0.6667,
+      "recall": 0.8,
+      "f1": 0.7273,
+      "truePositives": 4,
+      "falseFlags": 2,
+      "missed": 1
+    },
+    "claimRecall": 1.0,
+    "f1": 0.8889
+  },
+  "thresholds": {
+    "precisionOk": true,
+    "inclusiveRecallOk": true,
+    "proceedToStep3": true
+  },
+  "flagsByLabel": {
+    "potential_contradiction": 4,
+    "needs_review": 5
+  },
+  "totalFlags": 9,
+  "rawSources": {
+    "statement": 8,
+    "timeline": 5
+  },
+  "targetPairs": {
+    "E01-P01": {
+      "foundAs": "potential_contradiction",
+      "primaryHit": true,
+      "inclusiveHit": true,
+      "flag": {
+        "label": "potential_contradiction",
+        "flagId": "46b760b7dc",
+        "a": "No, I did not stop anywhere. I was home by 10:00 PM and I watched television until midnight.",
+        "b": "I was closing the bakery next to the pharmacy at about 10:15 PM when I saw Eli Navarro near the pharmacy side door."
+      },
+      "note": "Home by 10:00 PM versus seen near the pharmacy at 10:15 PM. A reviewer should look at it."
+    },
+    "E01-P04": {
+      "foundAs": null,
+      "primaryHit": false,
+      "inclusiveHit": false,
+      "flag": null,
+      "note": "Home by 10:00 PM versus seen walking toward the pharmacy a little after ten."
+    },
+    "E01-P11": {
+      "foundAs": "potential_contradiction",
+      "primaryHit": true,
+      "inclusiveHit": true,
+      "flag": {
+        "label": "potential_contradiction",
+        "flagId": "c3ab19ca86",
+        "a": "I finished my shift at the diner around 9:30 PM and walked straight home along Mill Road.",
+        "b": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag."
+      },
+      "note": "Walked straight home versus walking toward the pharmacy."
+    },
+    "E01-P12": {
+      "foundAs": "potential_contradiction",
+      "primaryHit": true,
+      "inclusiveHit": true,
+      "flag": {
+        "label": "potential_contradiction",
+        "flagId": "0253e641b4",
+        "a": "No, I did not stop anywhere. I was home by 10:00 PM and I watched television until midnight.",
+        "b": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag."
+      },
+      "note": "Watching television at home until midnight versus walking toward the pharmacy after ten."
+    }
+  },
+  "falsePositivesPrimary": [
+    {
+      "id": "38e9c80e6f",
+      "reason": "could not align to a gold pair by statement pair and span overlap",
+      "label": "needs_review",
+      "category": "person",
+      "a": {
+        "statementId": "E01-S2",
+        "startSec": 31.38,
+        "endSec": 36.76,
+        "excerpt": "No, Eli was by himself. I did not see anyone else on Mill Road."
+      },
+      "b": {
+        "statementId": "E01-S3",
+        "startSec": 0.0,
+        "endSec": 0.0,
+        "excerpt": "On Tuesday evening I sat on my porch on Mill Road from about 9:45 PM until 11:00 PM."
+      }
+    }
+  ],
+  "falsePositivesOnGold": [],
+  "falsePositivesInclusiveExtra": [
+    {
+      "pairId": "E01-P02",
+      "gold": "unrelated",
+      "predicted": "needs_review",
+      "a": "I finished my shift at the diner around 9:30 PM and walked straight home along Mill Road.",
+      "b": "I was closing the bakery next to the pharmacy at about 10:15 PM when I saw Eli Navarro near the pharmacy side door.",
+      "note": "End of shift versus a sighting. Different events, even though the times are close."
+    }
+  ],
+  "usage": {
+    "calls": 14,
+    "cache_hits": 13,
+    "input_tokens": 13860,
+    "output_tokens": 1204,
+    "retries": 0,
+    "run_calls": 14,
+    "est_cost_usd": 0.021868,
+    "by_stage": {
+      "extract": {
+        "calls": 0,
+        "cache_hits": 10,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "est_cost_usd": 0.0
+      },
+      "statement": {
+        "calls": 0,
+        "cache_hits": 3,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "est_cost_usd": 0.0
+      },
+      "verify": {
+        "calls": 14,
+        "cache_hits": 0,
+        "input_tokens": 13860,
+        "output_tokens": 1204,
+        "est_cost_usd": 0.021868
+      }
+    },
+    "pipeline": {
+      "statement_candidates": 14,
+      "lexical_candidates": 0,
+      "verified": 8,
+      "dropped": 6,
+      "timeline": 5
+    }
+  },
+  "pipeline": {
+    "statementCandidates": 14,
+    "lexicalCandidates": 0,
+    "verified": 8,
+    "dropped": 6,
+    "timelineFlags": 5
+  },
+  "notes": [
+    "Extract+statement cache hits expected; verify-v2 new. Lexical candidates must be 0 when statement compare succeeds."
+  ]
+}

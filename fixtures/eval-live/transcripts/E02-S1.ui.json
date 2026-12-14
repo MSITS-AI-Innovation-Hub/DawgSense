@@ -1,0 +1,56 @@
+[
+  {
+    "id": "E02-S1-seg-0",
+    "statementId": "E02-S1",
+    "startSec": 0.5,
+    "endSec": 2.42,
+    "speaker": "Speaker 1",
+    "text": "Walk me through Friday afternoon.",
+    "confidence": 0.97
+  },
+  {
+    "id": "E02-S1-seg-1",
+    "statementId": "E02-S1",
+    "startSec": 2.82,
+    "endSec": 9.74,
+    "speaker": "Speaker 2",
+    "text": "I clocked out at 4:00 PM, then I helped Len load three pallets onto the blue box truck.",
+    "confidence": 0.9700000000000001
+  },
+  {
+    "id": "E02-S1-seg-2",
+    "statementId": "E02-S1",
+    "startSec": 10.14,
+    "endSec": 12.45,
+    "speaker": "Speaker 1",
+    "text": "Who else was on the dock?",
+    "confidence": 0.9699999999999999
+  },
+  {
+    "id": "E02-S1-seg-3",
+    "statementId": "E02-S1",
+    "startSec": 12.85,
+    "endSec": 19,
+    "speaker": "Speaker 2",
+    "text": "Only Len and me. The driver, Hector, arrived around 4:30 PM and signed for the load.",
+    "confidence": 0.9700000000000002
+  },
+  {
+    "id": "E02-S1-seg-4",
+    "statementId": "E02-S1",
+    "startSec": 19.4,
+    "endSec": 21.32,
+    "speaker": "Speaker 1",
+    "text": "Did you operate the forklift?",
+    "confidence": 0.97
+  },
+  {
+    "id": "E02-S1-seg-5",
+    "statementId": "E02-S1",
+    "startSec": 21.72,
+    "endSec": 26.72,
+    "speaker": "Speaker 2",
+    "text": "I never touched the forklift that day. Len drove it the whole time.",
+    "confidence": 0.9700000000000001
+  }
+]

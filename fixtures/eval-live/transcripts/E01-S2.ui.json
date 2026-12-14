@@ -1,0 +1,74 @@
+[
+  {
+    "id": "E01-S2-seg-0",
+    "statementId": "E01-S2",
+    "startSec": 0.5,
+    "endSec": 3.19,
+    "speaker": "Speaker 1",
+    "text": "What did you see on Tuesday night?",
+    "confidence": 0.9699999999999999
+  },
+  {
+    "id": "E01-S2-seg-1",
+    "statementId": "E01-S2",
+    "startSec": 3.59,
+    "endSec": 12.44,
+    "speaker": "Speaker 2",
+    "text": "I was closing the bakery next to the pharmacy at about 10:15 PM when I saw Eli Navarro near the pharmacy side door.",
+    "confidence": 0.9699999999999998
+  },
+  {
+    "id": "E01-S2-seg-2",
+    "statementId": "E01-S2",
+    "startSec": 12.84,
+    "endSec": 14.76,
+    "speaker": "Speaker 1",
+    "text": "How did you recognize him?",
+    "confidence": 0.97
+  },
+  {
+    "id": "E01-S2-seg-3",
+    "statementId": "E01-S2",
+    "startSec": 15.16,
+    "endSec": 23.24,
+    "speaker": "Speaker 2",
+    "text": "He is a line cook at the diner and I see him most days. Eli was wearing a dark hooded jacket.",
+    "confidence": 0.9699999999999999
+  },
+  {
+    "id": "E01-S2-seg-4",
+    "statementId": "E01-S2",
+    "startSec": 23.64,
+    "endSec": 25.95,
+    "speaker": "Speaker 1",
+    "text": "Did he have anything with him?",
+    "confidence": 0.9699999999999999
+  },
+  {
+    "id": "E01-S2-seg-5",
+    "statementId": "E01-S2",
+    "startSec": 26.35,
+    "endSec": 29.04,
+    "speaker": "Speaker 2",
+    "text": "Yes, Eli was carrying a black bag.",
+    "confidence": 0.9699999999999999
+  },
+  {
+    "id": "E01-S2-seg-6",
+    "statementId": "E01-S2",
+    "startSec": 29.44,
+    "endSec": 30.98,
+    "speaker": "Speaker 1",
+    "text": "Was anyone with him?",
+    "confidence": 0.97
+  },
+  {
+    "id": "E01-S2-seg-7",
+    "statementId": "E01-S2",
+    "startSec": 31.38,
+    "endSec": 36.76,
+    "speaker": "Speaker 2",
+    "text": "No, Eli was by himself. I did not see anyone else on Mill Road.",
+    "confidence": 0.9700000000000001
+  }
+]

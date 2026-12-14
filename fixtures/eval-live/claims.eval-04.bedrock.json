@@ -1,0 +1,94 @@
+{
+  "claims": [
+    {
+      "id": "E04-c01",
+      "statement_id": "E04-S1",
+      "segment_id": "E04-S1-seg-1",
+      "category": "time",
+      "text": "about 8:00 AM",
+      "normalized": "~08:00",
+      "start_sec": 3.21
+    },
+    {
+      "id": "E04-c02",
+      "statement_id": "E04-S1",
+      "segment_id": "E04-S1-seg-1",
+      "category": "time",
+      "text": "around 8:30 AM",
+      "normalized": "~08:30",
+      "start_sec": 3.21
+    },
+    {
+      "id": "E04-c03",
+      "statement_id": "E04-S1",
+      "segment_id": "E04-S1-seg-1",
+      "category": "object",
+      "text": "twelve road bikes",
+      "normalized": "12 road bikes",
+      "start_sec": 3.21
+    },
+    {
+      "id": "E04-c04",
+      "statement_id": "E04-S1",
+      "segment_id": "E04-S1-seg-3",
+      "category": "person",
+      "text": "Only two people have keys, me and my manager, Ibrahim Sy",
+      "normalized": "2 keyholders: rosa, ibrahim",
+      "start_sec": 14.39
+    },
+    {
+      "id": "E04-c05",
+      "statement_id": "E04-S1",
+      "segment_id": "E04-S1-seg-5",
+      "category": "action",
+      "text": "the back door was locked when I arrived",
+      "normalized": "found back door locked",
+      "start_sec": 21.34
+    },
+    {
+      "id": "E04-c06",
+      "statement_id": "E04-S2",
+      "segment_id": "E04-S2-seg-0",
+      "category": "time",
+      "text": "around 6:00 PM",
+      "normalized": "~18:00",
+      "start_sec": 0
+    },
+    {
+      "id": "E04-c07",
+      "statement_id": "E04-S2",
+      "segment_id": "E04-S2-seg-0",
+      "category": "action",
+      "text": "locked both the front door and the back door",
+      "normalized": "locked front and back doors",
+      "start_sec": 0
+    },
+    {
+      "id": "E04-c08",
+      "statement_id": "E04-S2",
+      "segment_id": "E04-S2-seg-1",
+      "category": "time",
+      "text": "roughly 8:30 AM",
+      "normalized": "~08:30",
+      "start_sec": 0
+    },
+    {
+      "id": "E04-c09",
+      "statement_id": "E04-S2",
+      "segment_id": "E04-S2-seg-1",
+      "category": "object",
+      "text": "ten road bikes",
+      "normalized": "10 road bikes",
+      "start_sec": 0
+    },
+    {
+      "id": "E04-c10",
+      "statement_id": "E04-S2",
+      "segment_id": "E04-S2-seg-2",
+      "category": "person",
+      "text": "one of three people with keys",
+      "normalized": "3 keyholders incl ibrahim",
+      "start_sec": 0
+    }
+  ]
+}

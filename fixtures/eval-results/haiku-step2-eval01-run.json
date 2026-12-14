@@ -1,0 +1,96 @@
+{
+  "label": "step2-eval01",
+  "startedAt": "2026-12-03T10:40:51.183424+00:00",
+  "source": "model",
+  "scope": "claim extraction and comparison only; gold transcripts used as input; transcription and diarization not evaluated",
+  "models": {
+    "extract": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "compare": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+    "embed": "lexical"
+  },
+  "promptVersions": {
+    "extract": "extract-v2",
+    "compare": "compare-v2",
+    "compare_stmt": "compare-stmt-v1",
+    "verify": "verify-v1"
+  },
+  "variant": null,
+  "settings": {
+    "topK": 3,
+    "minSim": 0.12,
+    "divergentAs": "consistent",
+    "region": "us-east-1",
+    "guardrail": false,
+    "extractMaxTokens": 1500,
+    "compareMaxTokens": 800,
+    "maxCallsPerCase": 60,
+    "maxCallsPerRun": 300,
+    "embeddings": "lexical"
+  },
+  "dataset": "synthetic evaluation set v1 (not DPS data)",
+  "cases": {
+    "eval-01": {
+      "turns": 10,
+      "claims": 18,
+      "quotesDropped": 0,
+      "turnsWithoutClaims": 0,
+      "statementCandidates": 14,
+      "lexicalCandidates": 41,
+      "verified": 15,
+      "dropped": 40,
+      "timelineFlags": 5,
+      "flags": 20,
+      "rawLabels": {
+        "needs_review": 11,
+        "possible_contradiction": 9
+      },
+      "usage": {
+        "calls": 58,
+        "cache_hits": 10,
+        "input_tokens": 54106,
+        "output_tokens": 6160,
+        "retries": 0,
+        "run_calls": 58,
+        "est_cost_usd": 0.093397,
+        "by_stage": {
+          "extract": {
+            "calls": 0,
+            "cache_hits": 10,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "est_cost_usd": 0.0
+          },
+          "statement": {
+            "calls": 3,
+            "cache_hits": 0,
+            "input_tokens": 4366,
+            "output_tokens": 1427,
+            "est_cost_usd": 0.012651
+          },
+          "verify": {
+            "calls": 55,
+            "cache_hits": 0,
+            "input_tokens": 49740,
+            "output_tokens": 4733,
+            "est_cost_usd": 0.080745
+          }
+        },
+        "pipeline": {
+          "statement_candidates": 14,
+          "lexical_candidates": 41,
+          "verified": 15,
+          "dropped": 40,
+          "timeline": 5
+        }
+      }
+    }
+  },
+  "seconds": 77.0,
+  "usageTotal": {
+    "run_calls": 58,
+    "input_tokens": 54106,
+    "output_tokens": 6160,
+    "cache_hits": 10,
+    "est_cost_usd": 0.093397
+  }
+}

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "E01-P01",
+    "caseId": "eval-01",
+    "label": "potential_contradiction",
+    "confidence": 0.9,
+    "topic": "Home by 10:00 PM versus seen near the pharmacy at 10:15 PM. A reviewer should look at it.",
+    "category": "time",
+    "explanation": "Home by 10:00 PM versus seen near the pharmacy at 10:15 PM. A reviewer should look at it.",
+    "a": {
+      "statementId": "E01-S1",
+      "segmentId": "E01-S1-seg-3",
+      "startSec": 14.01,
+      "endSec": 20.93,
+      "speaker": "Speaker 2",
+      "excerpt": "No, I did not stop anywhere. I was home by 10:00 PM and I watched television until midnight."
+    },
+    "b": {
+      "statementId": "E01-S2",
+      "segmentId": "E01-S2-seg-1",
+      "startSec": 3.59,
+      "endSec": 12.44,
+      "speaker": "Speaker 2",
+      "excerpt": "I was closing the bakery next to the pharmacy at about 10:15 PM when I saw Eli Navarro near the pharmacy side door."
+    },
+    "reviewStatus": "open",
+    "claimIds": [
+      "E01-c05",
+      "E01-c08"
+    ]
+  },
+  {
+    "id": "E01-P02",
+    "caseId": "eval-01",
+    "label": "unrelated",
+    "confidence": 0.9,
+    "topic": "End of shift versus a sighting. Different events, even though the times are close.",
+    "category": "time",
+    "explanation": "End of shift versus a sighting. Different events, even though the times are close.",
+    "a": {
+      "statementId": "E01-S1",
+      "segmentId": "E01-S1-seg-1",
+      "startSec": 3.98,
+      "endSec": 10.52,
+      "speaker": "Speaker 2",
+      "excerpt": "I finished my shift at the diner around 9:30 PM and walked straight home along Mill Road."
+    },
+    "b": {
+      "statementId": "E01-S2",
+      "segmentId": "E01-S2-seg-1",
+      "startSec": 3.59,
+      "endSec": 12.44,
+      "speaker": "Speaker 2",
+      "excerpt": "I was closing the bakery next to the pharmacy at about 10:15 PM when I saw Eli Navarro near the pharmacy side door."
+    },
+    "reviewStatus": "open",
+    "claimIds": [
+      "E01-c01",
+      "E01-c08"
+    ]
+  },
+  {
+    "id": "E01-P03",
+    "caseId": "eval-01",
+    "label": "unrelated",
+    "confidence": 0.9,
+    "topic": "End of shift versus the neighbor's porch period. Different events.",
+    "category": "time",
+    "explanation": "End of shift versus the neighbor's porch period. Different events.",
+    "a": {
+      "statementId": "E01-S1",
+      "segmentId": "E01-S1-seg-1",
+      "startSec": 3.98,
+      "endSec": 10.52,
+      "speaker": "Speaker 2",
+      "excerpt": "I finished my shift at the diner around 9:30 PM and walked straight home along Mill Road."
+    },
+    "b": {
+      "statementId": "E01-S3",
+      "segmentId": "E01-S3-seg-0",
+      "startSec": 0,
+      "endSec": 0,
+      "speaker": "Author",
+      "excerpt": "On Tuesday evening I sat on my porch on Mill Road from about 9:45 PM until 11:00 PM."
+    },
+    "reviewStatus": "open",
+    "claimIds": [
+      "E01-c01",
+      "E01-c14"
+    ]
+  },
+  {
+    "id": "E01-P04",
+    "caseId": "eval-01",
+    "label": "potential_contradiction",
+    "confidence": 0.9,
+    "topic": "Home by 10:00 PM versus seen walking toward the pharmacy a little after ten.",
+    "category": "time",
+    "explanation": "Home by 10:00 PM versus seen walking toward the pharmacy a little after ten.",
+    "a": {
+      "statementId": "E01-S1",
+      "segmentId": "E01-S1-seg-3",
+      "startSec": 14.01,
+      "endSec": 20.93,
+      "speaker": "Speaker 2",
+      "excerpt": "No, I did not stop anywhere. I was home by 10:00 PM and I watched television until midnight."
+    },
+    "b": {
+      "statementId": "E01-S3",
+      "segmentId": "E01-S3-seg-1",
+      "startSec": 0,
+      "endSec": 0,
+      "speaker": "Author",
+      "excerpt": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag."
+    },
+    "reviewStatus": "open",
+    "claimIds": [
+      "E01-c05",
+      "E01-c16"
+    ]
+  },
+  {
+    "id": "E01-P05",
+    "caseId": "eval-01",
+    "label": "consistent",
+    "confidence": 0.9,
+    "topic": "About 10:15 PM and a little after ten describe the same sighting within hedging.",
+    "category": "time",
+    "explanation": "About 10:15 PM and a little after ten describe the same sighting within hedging.",
+    "a": {
+      "statementId": "E01-S2",
+      "segmentId": "E01-S2-seg-1",
+      "startSec": 3.59,
+      "endSec": 12.44,
+      "speaker": "Speaker 2",
+      "excerpt": "I was closing the bakery next to the pharmacy at about 10:15 PM when I saw Eli Navarro near the pharmacy side door."
+    },
+    "b": {
+      "statementId": "E01-S3",
+      "segmentId": "E01-S3-seg-1",
+      "startSec": 0,
+      "endSec": 0,
+      "speaker": "Author",
+      "excerpt": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag."
+    },
+    "reviewStatus": "open",
+    "claimIds": [
+      "E01-c08",
+      "E01-c16"
+    ]
+  },
+  {
+    "id": "E01-P06",
+    "caseId": "eval-01",
+    "label": "potential_contradiction",
+    "confidence": 0.9,
+    "topic": "Gray duffel bag versus black bag, same named person.",
+    "category": "object",
+    "explanation": "Gray duffel bag versus black bag, same named person.",
+    "a": {
+      "statementId": "E01-S1",
+      "segmentId": "E01-S1-seg-5",
+      "startSec": 23.27,
+      "endSec": 26.73,
+      "speaker": "Speaker 2",
+      "excerpt": "Just a gray duffel bag with my work clothes."
+    },
+    "b": {
+      "statementId": "E01-S2",
+      "segmentId": "E01-S2-seg-5",
+      "startSec": 26.35,
+      "endSec": 29.04,
+      "speaker": "Speaker 2",
+      "excerpt": "Yes, Eli was carrying a black bag."
+    },
+    "reviewStatus": "open",
+    "claimIds": [
+      "E01-c07",
+      "E01-c12"
+    ]
+  },
+  {
+    "id": "E01-P07",
+    "caseId": "eval-01",
+    "label": "consistent",
+    "confidence": 0.9,
+    "topic": "A bag with no detail is compatible with a gray duffel bag.",
+    "category": "object",
+    "explanation": "A bag with no detail is compatible with a gray duffel bag.",
+    "a": {
+      "statementId": "E01-S1",
+      "segmentId": "E01-S1-seg-5",
+      "startSec": 23.27,
+      "endSec": 26.73,
+      "speaker": "Speaker 2",
+      "excerpt": "Just a gray duffel bag with my work clothes."
+    },
+    "b": {
+      "statementId": "E01-S3",
+      "segmentId": "E01-S3-seg-1",
+      "startSec": 0,
+      "endSec": 0,
+      "speaker": "Author",
+      "excerpt": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag."
+    },
+    "reviewStatus": "open",
+    "claimIds": [
+      "E01-c07",
+      "E01-c18"
+    ]
+  },
+  {
+    "id": "E01-P08",
+    "caseId": "eval-01",
+    "label": "consistent",
+    "confidence": 0.9,
+    "topic": "A bag with no detail is compatible with a black bag.",
+    "category": "object",
+    "explanation": "A bag with no detail is compatible with a black bag.",
+    "a": {
+      "statementId": "E01-S2",
+      "segmentId": "E01-S2-seg-5",
+      "startSec": 26.35,
+      "endSec": 29.04,
+      "speaker": "Speaker 2",
+      "excerpt": "Yes, Eli was carrying a black bag."
+    },
+    "b": {
+      "statementId": "E01-S3",
+      "segmentId": "E01-S3-seg-1",
+      "startSec": 0,
+      "endSec": 0,
+      "speaker": "Author",
+      "excerpt": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag."
+    },
+    "reviewStatus": "open",
+    "claimIds": [
+      "E01-c12",
+      "E01-c18"
+    ]
+  },
+  {
+    "id": "E01-P09",
+    "caseId": "eval-01",
+    "label": "unrelated",
+    "confidence": 0.9,
+    "topic": "A duffel bag versus a jacket. Different items.",
+    "category": "object",
+    "explanation": "A duffel bag versus a jacket. Different items.",
+    "a": {
+      "statementId": "E01-S1",
+      "segmentId": "E01-S1-seg-5",
+      "startSec": 23.27,
+      "endSec": 26.73,
+      "speaker": "Speaker 2",
+      "excerpt": "Just a gray duffel bag with my work clothes."
+    },
+    "b": {
+      "statementId": "E01-S2",
+      "segmentId": "E01-S2-seg-3",
+      "startSec": 15.16,
+      "endSec": 23.24,
+      "speaker": "Speaker 2",
+      "excerpt": "He is a line cook at the diner and I see him most days. Eli was wearing a dark hooded jacket."
+    },
+    "reviewStatus": "open",
+    "claimIds": [
+      "E01-c07",
+      "E01-c11"
+    ]
+  },
+  {
+    "id": "E01-P10",
+    "caseId": "eval-01",
+    "label": "unrelated",
+    "confidence": 0.9,
+    "topic": "Pharmacy side door versus the neighbor's porch. Different places and roles.",
+    "category": "location",
+    "explanation": "Pharmacy side door versus the neighbor's porch. Different places and roles.",
+    "a": {
+      "statementId": "E01-S2",
+      "segmentId": "E01-S2-seg-1",
+      "startSec": 3.59,
+      "endSec": 12.44,
+      "speaker": "Speaker 2",
+      "excerpt": "I was closing the bakery next to the pharmacy at about 10:15 PM when I saw Eli Navarro near the pharmacy side door."
+    },
+    "b": {
+      "statementId": "E01-S3",
+      "segmentId": "E01-S3-seg-0",
+      "startSec": 0,
+      "endSec": 0,
+      "speaker": "Author",
+      "excerpt": "On Tuesday evening I sat on my porch on Mill Road from about 9:45 PM until 11:00 PM."
+    },
+    "reviewStatus": "open",
+    "claimIds": [
+      "E01-c09",
+      "E01-c15"
+    ]
+  },
+  {
+    "id": "E01-P11",
+    "caseId": "eval-01",
+    "label": "potential_contradiction",
+    "confidence": 0.9,
+    "topic": "Walked straight home versus walking toward the pharmacy.",
+    "category": "action",
+    "explanation": "Walked straight home versus walking toward the pharmacy.",
+    "a": {
+      "statementId": "E01-S1",
+      "segmentId": "E01-S1-seg-1",
+      "startSec": 3.98,
+      "endSec": 10.52,
+      "speaker": "Speaker 2",
+      "excerpt": "I finished my shift at the diner around 9:30 PM and walked straight home along Mill Road."
+    },
+    "b": {
+      "statementId": "E01-S3",
+      "segmentId": "E01-S3-seg-1",
+      "startSec": 0,
+      "endSec": 0,
+      "speaker": "Author",
+      "excerpt": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag."
+    },
+    "reviewStatus": "open",
+    "claimIds": [
+      "E01-c02",
+      "E01-c17"
+    ]
+  },
+  {
+    "id": "E01-P12",
+    "caseId": "eval-01",
+    "label": "potential_contradiction",
+    "confidence": 0.9,
+    "topic": "Watching television at home until midnight versus walking toward the pharmacy after ten.",
+    "category": "action",
+    "explanation": "Watching television at home until midnight versus walking toward the pharmacy after ten.",
+    "a": {
+      "statementId": "E01-S1",
+      "segmentId": "E01-S1-seg-3",
+      "startSec": 14.01,
+      "endSec": 20.93,
+      "speaker": "Speaker 2",
+      "excerpt": "No, I did not stop anywhere. I was home by 10:00 PM and I watched television until midnight."
+    },
+    "b": {
+      "statementId": "E01-S3",
+      "segmentId": "E01-S3-seg-1",
+      "startSec": 0,
+      "endSec": 0,
+      "speaker": "Author",
+      "excerpt": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag."
+    },
+    "reviewStatus": "open",
+    "claimIds": [
+      "E01-c06",
+      "E01-c17"
+    ]
+  },
+  {
+    "id": "E01-P13",
+    "caseId": "eval-01",
+    "label": "unrelated",
+    "confidence": 0.9,
+    "topic": "Watching television versus a car driving away. Different events.",
+    "category": "action",
+    "explanation": "Watching television versus a car driving away. Different events.",
+    "a": {
+      "statementId": "E01-S1",
+      "segmentId": "E01-S1-seg-3",
+      "startSec": 14.01,
+      "endSec": 20.93,
+      "speaker": "Speaker 2",
+      "excerpt": "No, I did not stop anywhere. I was home by 10:00 PM and I watched television until midnight."
+    },
+    "b": {
+      "statementId": "E01-S3",
+      "segmentId": "E01-S3-seg-2",
+      "startSec": 0,
+      "endSec": 0,
+      "speaker": "Author",
+      "excerpt": "Later I heard a door slam and a car drove away."
+    },
+    "reviewStatus": "open",
+    "claimIds": [
+      "E01-c06",
+      "E01-c19"
+    ]
+  }
+]

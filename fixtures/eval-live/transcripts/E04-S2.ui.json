@@ -1,0 +1,29 @@
+[
+  {
+    "id": "E04-S2-seg-0",
+    "statementId": "E04-S2",
+    "startSec": 0,
+    "endSec": 0,
+    "speaker": "Author",
+    "text": "I closed the shop on Saturday at around 6:00 PM and I locked both the front door and the back door.",
+    "confidence": 0.97
+  },
+  {
+    "id": "E04-S2-seg-1",
+    "statementId": "E04-S2",
+    "startSec": 0,
+    "endSec": 0,
+    "speaker": "Author",
+    "text": "On Monday Rosa Delgado called me at roughly 8:30 AM to say that ten road bikes were missing.",
+    "confidence": 0.97
+  },
+  {
+    "id": "E04-S2-seg-2",
+    "statementId": "E04-S2",
+    "startSec": 0,
+    "endSec": 0,
+    "speaker": "Author",
+    "text": "I am one of three people with keys. The third key belongs to the part time mechanic, Tomas Quill.",
+    "confidence": 0.97
+  }
+]

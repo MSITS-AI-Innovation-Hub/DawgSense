@@ -1,0 +1,32 @@
+{
+  "transcriptionAccuracy": 0,
+  "diarizationErrorRate": 1,
+  "precision": 1,
+  "recall": 0.3333,
+  "f1": 0.5,
+  "falseFlags": 0,
+  "missedInconsistencies": 6,
+  "attributionCoverage": 1,
+  "confusionMatrix": [
+    [4, 3, 1],
+    [0, 3, 0],
+    [2, 1, 2]
+  ],
+  "byAudioCondition": [
+    { "condition": "clean", "precision": 1, "recall": 0.5, "f1": 0.6667 },
+    { "condition": "noisy", "precision": 1, "recall": 0.5, "f1": 0.6667 },
+    { "condition": "low_bitrate", "precision": 0, "recall": 0, "f1": 0 }
+  ],
+  "source": "model",
+  "dataset": "Claude Haiku 4.5, synthetic eval set (4 cases, 32 labeled pairs), single human labeler, eval-01 used for tuning",
+  "evaluated": {
+    "transcription": false,
+    "diarization": false,
+    "comparison": true,
+    "attribution": true
+  },
+  "scope": "Held-out micro-average on eval-02 to eval-04 (9 possible contradiction pairs). Claim extraction and comparison only. Transcription and diarization not evaluated. Scorer frozen at 99fa8c0 span-overlap alignment. Baseline and with-speaker held-out P/R/F1 matched.",
+  "conditionsTested": ["clean", "noisy", "low_bitrate"],
+  "conditionsNotTested": ["accented"],
+  "runDate": "2026-12-03"
+}

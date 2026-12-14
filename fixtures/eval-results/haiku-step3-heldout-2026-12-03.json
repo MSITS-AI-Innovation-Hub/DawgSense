@@ -1,0 +1,297 @@
+{
+  "step": 3,
+  "cases": [
+    "eval-02",
+    "eval-03",
+    "eval-04"
+  ],
+  "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "promptVersions": {
+    "extract": "extract-v2",
+    "compare": "compare-v2",
+    "compare_stmt": "compare-stmt-v1",
+    "verify": "verify-v2"
+  },
+  "heldOutTotals": {
+    "precision": 1.0,
+    "recallContradictionOnly": {
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1": 0.8,
+      "truePositives": 6,
+      "falseFlags": 0,
+      "missed": 3
+    },
+    "recallIncludingNeedsReview": {
+      "precision": 1.0,
+      "recall": 0.7778,
+      "f1": 0.875,
+      "truePositives": 7,
+      "falseFlags": 0,
+      "missed": 2
+    },
+    "claimRecall": 1.0,
+    "f1": 0.8,
+    "falseFlags": 0,
+    "missed": 3
+  },
+  "perCase": [
+    {
+      "caseId": "eval-02",
+      "precision": 1.0,
+      "recallContradictionOnly": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "truePositives": 3,
+        "falseFlags": 0,
+        "missed": 1
+      },
+      "recallIncludingNeedsReview": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "truePositives": 4,
+        "falseFlags": 0,
+        "missed": 0
+      },
+      "claimRecall": 1.0,
+      "flagsByLabel": {
+        "needs_review": 1,
+        "potential_contradiction": 3
+      },
+      "totalFlags": 4,
+      "rawSources": {
+        "statement": 5
+      },
+      "missed": [
+        {
+          "pairId": "E02-P01",
+          "gold": "potential_contradiction",
+          "predicted": "needs_review",
+          "note": "Three pallets versus five pallets, same load."
+        }
+      ],
+      "usage": {
+        "calls": 7,
+        "cache_hits": 6,
+        "input_tokens": 7439,
+        "output_tokens": 1120,
+        "retries": 0,
+        "run_calls": 7,
+        "est_cost_usd": 0.014343,
+        "by_stage": {
+          "extract": {
+            "calls": 0,
+            "cache_hits": 6,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "est_cost_usd": 0.0
+          },
+          "statement": {
+            "calls": 1,
+            "cache_hits": 0,
+            "input_tokens": 1549,
+            "output_tokens": 588,
+            "est_cost_usd": 0.004938
+          },
+          "verify": {
+            "calls": 6,
+            "cache_hits": 0,
+            "input_tokens": 5890,
+            "output_tokens": 532,
+            "est_cost_usd": 0.009405
+          }
+        },
+        "pipeline": {
+          "statement_candidates": 6,
+          "lexical_candidates": 0,
+          "verified": 5,
+          "dropped": 1,
+          "timeline": 0
+        }
+      },
+      "pipeline": {
+        "statementCandidates": 6,
+        "lexicalCandidates": 0,
+        "verified": 5,
+        "dropped": 1,
+        "timelineFlags": 0
+      }
+    },
+    {
+      "caseId": "eval-03",
+      "precision": 1.0,
+      "recallContradictionOnly": {
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "truePositives": 1,
+        "falseFlags": 0,
+        "missed": 2
+      },
+      "recallIncludingNeedsReview": {
+        "precision": 1.0,
+        "recall": 0.3333,
+        "f1": 0.5,
+        "truePositives": 1,
+        "falseFlags": 0,
+        "missed": 2
+      },
+      "claimRecall": 1.0,
+      "flagsByLabel": {
+        "potential_contradiction": 1
+      },
+      "totalFlags": 1,
+      "rawSources": {
+        "statement": 1
+      },
+      "missed": [
+        {
+          "pairId": "E03-P01",
+          "gold": "potential_contradiction",
+          "predicted": null,
+          "note": "Called security first versus looked at the car first. Same person, opposite order."
+        },
+        {
+          "pairId": "E03-P02",
+          "gold": "potential_contradiction",
+          "predicted": null,
+          "note": "Driver side mirror versus passenger side mirror."
+        }
+      ],
+      "usage": {
+        "calls": 5,
+        "cache_hits": 7,
+        "input_tokens": 5177,
+        "output_tokens": 686,
+        "retries": 0,
+        "run_calls": 12,
+        "est_cost_usd": 0.009468,
+        "by_stage": {
+          "extract": {
+            "calls": 0,
+            "cache_hits": 7,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "est_cost_usd": 0.0
+          },
+          "statement": {
+            "calls": 1,
+            "cache_hits": 0,
+            "input_tokens": 1354,
+            "output_tokens": 366,
+            "est_cost_usd": 0.003502
+          },
+          "verify": {
+            "calls": 4,
+            "cache_hits": 0,
+            "input_tokens": 3823,
+            "output_tokens": 320,
+            "est_cost_usd": 0.005965
+          }
+        },
+        "pipeline": {
+          "statement_candidates": 4,
+          "lexical_candidates": 0,
+          "verified": 1,
+          "dropped": 3,
+          "timeline": 0
+        }
+      },
+      "pipeline": {
+        "statementCandidates": 4,
+        "lexicalCandidates": 0,
+        "verified": 1,
+        "dropped": 3,
+        "timelineFlags": 0
+      }
+    },
+    {
+      "caseId": "eval-04",
+      "precision": 1.0,
+      "recallContradictionOnly": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "truePositives": 2,
+        "falseFlags": 0,
+        "missed": 0
+      },
+      "recallIncludingNeedsReview": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "truePositives": 2,
+        "falseFlags": 0,
+        "missed": 0
+      },
+      "claimRecall": 1.0,
+      "flagsByLabel": {
+        "potential_contradiction": 2
+      },
+      "totalFlags": 2,
+      "rawSources": {
+        "statement": 5
+      },
+      "missed": [],
+      "usage": {
+        "calls": 6,
+        "cache_hits": 6,
+        "input_tokens": 6283,
+        "output_tokens": 856,
+        "retries": 0,
+        "run_calls": 18,
+        "est_cost_usd": 0.011619,
+        "by_stage": {
+          "extract": {
+            "calls": 0,
+            "cache_hits": 6,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "est_cost_usd": 0.0
+          },
+          "statement": {
+            "calls": 1,
+            "cache_hits": 0,
+            "input_tokens": 1450,
+            "output_tokens": 458,
+            "est_cost_usd": 0.004114
+          },
+          "verify": {
+            "calls": 5,
+            "cache_hits": 0,
+            "input_tokens": 4833,
+            "output_tokens": 398,
+            "est_cost_usd": 0.007505
+          }
+        },
+        "pipeline": {
+          "statement_candidates": 5,
+          "lexical_candidates": 0,
+          "verified": 5,
+          "dropped": 0,
+          "timeline": 0
+        }
+      },
+      "pipeline": {
+        "statementCandidates": 5,
+        "lexicalCandidates": 0,
+        "verified": 5,
+        "dropped": 0,
+        "timelineFlags": 0
+      }
+    }
+  ],
+  "allFalsePositives": [],
+  "usageTotal": {
+    "run_calls": 18,
+    "input_tokens": 18899,
+    "output_tokens": 2662,
+    "cache_hits": 19,
+    "est_cost_usd": 0.03543
+  },
+  "notes": [
+    "Prompts frozen after Step 2b. No prompt changes after looking at held-out. Lexical fallback unused (0) on all cases."
+  ]
+}

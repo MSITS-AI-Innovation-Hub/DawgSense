@@ -1,0 +1,56 @@
+[
+  {
+    "id": "E01-S1-seg-0",
+    "statementId": "E01-S1",
+    "startSec": 0.5,
+    "endSec": 3.58,
+    "speaker": "Speaker 1",
+    "text": "Tell me where you were on Tuesday night.",
+    "confidence": 0.9699999999999999
+  },
+  {
+    "id": "E01-S1-seg-1",
+    "statementId": "E01-S1",
+    "startSec": 3.98,
+    "endSec": 10.52,
+    "speaker": "Speaker 2",
+    "text": "I finished my shift at the diner around 9:30 PM and walked straight home along Mill Road.",
+    "confidence": 0.9700000000000001
+  },
+  {
+    "id": "E01-S1-seg-2",
+    "statementId": "E01-S1",
+    "startSec": 10.92,
+    "endSec": 13.61,
+    "speaker": "Speaker 1",
+    "text": "Did you stop anywhere on the way?",
+    "confidence": 0.9699999999999999
+  },
+  {
+    "id": "E01-S1-seg-3",
+    "statementId": "E01-S1",
+    "startSec": 14.01,
+    "endSec": 20.93,
+    "speaker": "Speaker 2",
+    "text": "No, I did not stop anywhere. I was home by 10:00 PM and I watched television until midnight.",
+    "confidence": 0.9700000000000001
+  },
+  {
+    "id": "E01-S1-seg-4",
+    "statementId": "E01-S1",
+    "startSec": 21.33,
+    "endSec": 22.87,
+    "speaker": "Speaker 1",
+    "text": "What were you carrying?",
+    "confidence": 0.97
+  },
+  {
+    "id": "E01-S1-seg-5",
+    "statementId": "E01-S1",
+    "startSec": 23.27,
+    "endSec": 26.73,
+    "speaker": "Speaker 2",
+    "text": "Just a gray duffel bag with my work clothes.",
+    "confidence": 0.9699999999999999
+  }
+]

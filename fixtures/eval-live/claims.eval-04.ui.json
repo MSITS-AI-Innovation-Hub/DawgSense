@@ -1,0 +1,92 @@
+[
+  {
+    "id": "E04-c01",
+    "statementId": "E04-S1",
+    "segmentId": "E04-S1-seg-1",
+    "category": "time",
+    "text": "about 8:00 AM",
+    "normalized": "~08:00",
+    "startSec": 3.21
+  },
+  {
+    "id": "E04-c02",
+    "statementId": "E04-S1",
+    "segmentId": "E04-S1-seg-1",
+    "category": "time",
+    "text": "around 8:30 AM",
+    "normalized": "~08:30",
+    "startSec": 3.21
+  },
+  {
+    "id": "E04-c03",
+    "statementId": "E04-S1",
+    "segmentId": "E04-S1-seg-1",
+    "category": "object",
+    "text": "twelve road bikes",
+    "normalized": "12 road bikes",
+    "startSec": 3.21
+  },
+  {
+    "id": "E04-c04",
+    "statementId": "E04-S1",
+    "segmentId": "E04-S1-seg-3",
+    "category": "person",
+    "text": "Only two people have keys, me and my manager, Ibrahim Sy",
+    "normalized": "2 keyholders: rosa, ibrahim",
+    "startSec": 14.39
+  },
+  {
+    "id": "E04-c05",
+    "statementId": "E04-S1",
+    "segmentId": "E04-S1-seg-5",
+    "category": "action",
+    "text": "the back door was locked when I arrived",
+    "normalized": "found back door locked",
+    "startSec": 21.34
+  },
+  {
+    "id": "E04-c06",
+    "statementId": "E04-S2",
+    "segmentId": "E04-S2-seg-0",
+    "category": "time",
+    "text": "around 6:00 PM",
+    "normalized": "~18:00",
+    "startSec": 0
+  },
+  {
+    "id": "E04-c07",
+    "statementId": "E04-S2",
+    "segmentId": "E04-S2-seg-0",
+    "category": "action",
+    "text": "locked both the front door and the back door",
+    "normalized": "locked front and back doors",
+    "startSec": 0
+  },
+  {
+    "id": "E04-c08",
+    "statementId": "E04-S2",
+    "segmentId": "E04-S2-seg-1",
+    "category": "time",
+    "text": "roughly 8:30 AM",
+    "normalized": "~08:30",
+    "startSec": 0
+  },
+  {
+    "id": "E04-c09",
+    "statementId": "E04-S2",
+    "segmentId": "E04-S2-seg-1",
+    "category": "object",
+    "text": "ten road bikes",
+    "normalized": "10 road bikes",
+    "startSec": 0
+  },
+  {
+    "id": "E04-c10",
+    "statementId": "E04-S2",
+    "segmentId": "E04-S2-seg-2",
+    "category": "person",
+    "text": "one of three people with keys",
+    "normalized": "3 keyholders incl ibrahim",
+    "startSec": 0
+  }
+]

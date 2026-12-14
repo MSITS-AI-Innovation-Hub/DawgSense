@@ -1,0 +1,391 @@
+{
+  "step": 2,
+  "caseId": "eval-01",
+  "model": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  "region": "us-east-1",
+  "runFolder": "eval/runs/20261203-step2-eval01",
+  "cacheConfirmFolder": "eval/runs/20261203-step2-eval01-cache",
+  "metricsEval01Only": {
+    "precision": 0.5,
+    "recallContradictionOnly": {
+      "precision": 0.5,
+      "recall": 0.6,
+      "f1": 0.5455,
+      "truePositives": 3,
+      "falseFlags": 3,
+      "missed": 2
+    },
+    "recallIncludingNeedsReview": {
+      "precision": 0.4,
+      "recall": 0.8,
+      "f1": 0.5333,
+      "truePositives": 4,
+      "falseFlags": 6,
+      "missed": 1
+    },
+    "claimRecall": 1.0,
+    "f1ContradictionOnly": 0.5455
+  },
+  "investigatorFlags": {
+    "total": 12,
+    "byLabel": {
+      "potential_contradiction": 6,
+      "needs_review": 6
+    },
+    "note": "Pipeline only emits possible contradiction or needs review after verify/timeline; consistent/unrelated are dropped.",
+    "sourcesAfterDedupe": {
+      "haikuOnly": 10,
+      "timelineMergedWithHaiku": 2,
+      "timelineOnly": 0
+    },
+    "rawBeforeDedupe": {
+      "statement": 11,
+      "lexical": 4,
+      "timeline": 5,
+      "byLabel": {
+        "possible_contradiction": 9,
+        "needs_review": 11
+      }
+    },
+    "flags": [
+      {
+        "id": "46b760b7dc",
+        "label": "potential_contradiction",
+        "sources": [
+          "statement"
+        ]
+      },
+      {
+        "id": "7528ca93d1",
+        "label": "needs_review",
+        "sources": [
+          "statement"
+        ]
+      },
+      {
+        "id": "b352d8d7ab",
+        "label": "potential_contradiction",
+        "sources": [
+          "statement"
+        ]
+      },
+      {
+        "id": "08b6206489",
+        "label": "needs_review",
+        "sources": [
+          "statement"
+        ]
+      },
+      {
+        "id": "0253e641b4",
+        "label": "potential_contradiction",
+        "sources": [
+          "statement"
+        ]
+      },
+      {
+        "id": "eca3dd450c",
+        "label": "needs_review",
+        "sources": [
+          "statement"
+        ]
+      },
+      {
+        "id": "b50f4159c2",
+        "label": "potential_contradiction",
+        "sources": [
+          "statement"
+        ]
+      },
+      {
+        "id": "2267916bb1",
+        "label": "potential_contradiction",
+        "sources": [
+          "statement"
+        ]
+      },
+      {
+        "id": "5ed4a46eac",
+        "label": "potential_contradiction",
+        "sources": [
+          "lexical"
+        ]
+      },
+      {
+        "id": "be27d57015",
+        "label": "needs_review",
+        "sources": [
+          "lexical"
+        ]
+      },
+      {
+        "id": "35439c106e",
+        "label": "needs_review",
+        "sources": [
+          "statement",
+          "timeline"
+        ]
+      },
+      {
+        "id": "34934e3971",
+        "label": "needs_review",
+        "sources": [
+          "statement",
+          "timeline"
+        ]
+      }
+    ]
+  },
+  "targetPairs": {
+    "E01-P01": {
+      "goldNote": "Home by 10:00 PM versus seen near the pharmacy at 10:15 PM. A reviewer should look at it.",
+      "foundAs": "potential_contradiction",
+      "primaryHit": true,
+      "inclusiveHit": true,
+      "flag": {
+        "label": "potential_contradiction",
+        "flagId": "46b760b7dc",
+        "a": "No, I did not stop anywhere. I was home by 10:00 PM and I watched television until midnight.",
+        "b": "I was closing the bakery next to the pharmacy at about 10:15 PM when I saw Eli Navarro near the pharmacy side door."
+      },
+      "goldA": "home by 10:00 PM",
+      "goldB": "about 10:15 PM"
+    },
+    "E01-P04": {
+      "goldNote": "Home by 10:00 PM versus seen walking toward the pharmacy a little after ten.",
+      "foundAs": null,
+      "primaryHit": false,
+      "inclusiveHit": false,
+      "flag": null,
+      "goldA": "home by 10:00 PM",
+      "goldB": "A little after ten o'clock"
+    },
+    "E01-P11": {
+      "goldNote": "Walked straight home versus walking toward the pharmacy.",
+      "foundAs": "needs_review",
+      "primaryHit": false,
+      "inclusiveHit": true,
+      "flag": {
+        "label": "needs_review",
+        "flagId": "08b6206489",
+        "a": "I finished my shift at the diner around 9:30 PM and walked straight home along Mill Road.",
+        "b": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag."
+      },
+      "goldA": "walked straight home",
+      "goldB": "walking quickly toward the pharmacy"
+    },
+    "E01-P12": {
+      "goldNote": "Watching television at home until midnight versus walking toward the pharmacy after ten.",
+      "foundAs": "potential_contradiction",
+      "primaryHit": true,
+      "inclusiveHit": true,
+      "flag": {
+        "label": "potential_contradiction",
+        "flagId": "0253e641b4",
+        "a": "No, I did not stop anywhere. I was home by 10:00 PM and I watched television until midnight.",
+        "b": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag."
+      },
+      "goldA": "watched television until midnight",
+      "goldB": "walking quickly toward the pharmacy"
+    }
+  },
+  "falsePositivesPrimary": [
+    {
+      "id": "b50f4159c2",
+      "reason": "could not align to a gold pair by statement pair and span overlap",
+      "label": "potential_contradiction",
+      "category": "person",
+      "a": {
+        "statementId": "E01-S2",
+        "startSec": 31.38,
+        "endSec": 36.76,
+        "excerpt": "No, Eli was by himself. I did not see anyone else on Mill Road."
+      },
+      "b": {
+        "statementId": "E01-S3",
+        "startSec": 0.0,
+        "endSec": 0.0,
+        "excerpt": "On Tuesday evening I sat on my porch on Mill Road from about 9:45 PM until 11:00 PM."
+      }
+    },
+    {
+      "id": "2267916bb1",
+      "reason": "could not align to a gold pair by statement pair and span overlap",
+      "label": "potential_contradiction",
+      "category": "person",
+      "a": {
+        "statementId": "E01-S2",
+        "startSec": 31.38,
+        "endSec": 36.76,
+        "excerpt": "No, Eli was by himself. I did not see anyone else on Mill Road."
+      },
+      "b": {
+        "statementId": "E01-S3",
+        "startSec": 0.0,
+        "endSec": 0.0,
+        "excerpt": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag."
+      }
+    },
+    {
+      "id": "5ed4a46eac",
+      "reason": "could not align to a gold pair by statement pair and span overlap",
+      "label": "potential_contradiction",
+      "category": "action",
+      "a": {
+        "statementId": "E01-S1",
+        "startSec": 3.98,
+        "endSec": 10.52,
+        "excerpt": "I finished my shift at the diner around 9:30 PM and walked straight home along Mill Road."
+      },
+      "b": {
+        "statementId": "E01-S2",
+        "startSec": 31.38,
+        "endSec": 36.76,
+        "excerpt": "No, Eli was by himself. I did not see anyone else on Mill Road."
+      }
+    }
+  ],
+  "falsePositivesInclusiveExtra": [
+    {
+      "kind": "unmatched_needs_review",
+      "id": "be27d57015",
+      "reason": "could not align to a gold pair by statement pair and span overlap",
+      "label": "needs_review",
+      "category": "person",
+      "a": {
+        "statementId": "E01-S1",
+        "startSec": 3.98,
+        "endSec": 10.52,
+        "excerpt": "I finished my shift at the diner around 9:30 PM and walked straight home along Mill Road."
+      },
+      "b": {
+        "statementId": "E01-S2",
+        "startSec": 31.38,
+        "endSec": 36.76,
+        "excerpt": "No, Eli was by himself. I did not see anyone else on Mill Road."
+      }
+    },
+    {
+      "kind": "aligned_non_pos_gold",
+      "pairId": "E01-P02",
+      "gold": "unrelated",
+      "note": "End of shift versus a sighting. Different events, even though the times are close.",
+      "predicted": "needs_review",
+      "flagId": "7528ca93d1",
+      "a": {
+        "statementId": "E01-S1",
+        "excerpt": "I finished my shift at the diner around 9:30 PM and walked straight home along Mill Road."
+      },
+      "b": {
+        "statementId": "E01-S2",
+        "excerpt": "I was closing the bakery next to the pharmacy at about 10:15 PM when I saw Eli Navarro near the pharmacy side door."
+      }
+    },
+    {
+      "kind": "aligned_non_pos_gold",
+      "pairId": "E01-P07",
+      "gold": "consistent",
+      "note": "A bag with no detail is compatible with a gray duffel bag.",
+      "predicted": "needs_review",
+      "flagId": "eca3dd450c",
+      "a": {
+        "statementId": "E01-S1",
+        "excerpt": "Just a gray duffel bag with my work clothes."
+      },
+      "b": {
+        "statementId": "E01-S3",
+        "excerpt": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag."
+      }
+    }
+  ],
+  "usage": {
+    "calls": 58,
+    "cache_hits": 10,
+    "input_tokens": 54106,
+    "output_tokens": 6160,
+    "retries": 0,
+    "run_calls": 58,
+    "est_cost_usd": 0.093397,
+    "by_stage": {
+      "extract": {
+        "calls": 0,
+        "cache_hits": 10,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "est_cost_usd": 0.0
+      },
+      "statement": {
+        "calls": 3,
+        "cache_hits": 0,
+        "input_tokens": 4366,
+        "output_tokens": 1427,
+        "est_cost_usd": 0.012651
+      },
+      "verify": {
+        "calls": 55,
+        "cache_hits": 0,
+        "input_tokens": 49740,
+        "output_tokens": 4733,
+        "est_cost_usd": 0.080745
+      }
+    },
+    "pipeline": {
+      "statement_candidates": 14,
+      "lexical_candidates": 41,
+      "verified": 15,
+      "dropped": 40,
+      "timeline": 5
+    }
+  },
+  "pipeline": {
+    "statementCandidates": 14,
+    "lexicalCandidates": 41,
+    "verified": 15,
+    "dropped": 40,
+    "timelineFlags": 5
+  },
+  "cacheRerun": {
+    "calls": 0,
+    "cache_hits": 68,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "retries": 0,
+    "run_calls": 0,
+    "est_cost_usd": 0.0,
+    "by_stage": {
+      "extract": {
+        "calls": 0,
+        "cache_hits": 10,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "est_cost_usd": 0.0
+      },
+      "statement": {
+        "calls": 0,
+        "cache_hits": 3,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "est_cost_usd": 0.0
+      },
+      "verify": {
+        "calls": 0,
+        "cache_hits": 55,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "est_cost_usd": 0.0
+      }
+    },
+    "pipeline": {
+      "statement_candidates": 14,
+      "lexical_candidates": 41,
+      "verified": 15,
+      "dropped": 40,
+      "timeline": 5
+    }
+  },
+  "notes": [
+    "Extract stage: 10/10 turns served from eval/cache (prior Step 5 extract-v2 cache); 0 live extract calls.",
+    "Near budget: 58/60 calls. Lexical fallback proposed 41 pairs; verify stopped after 55 verify calls with 15 kept and 40 dropped.",
+    "Cache rerun: 0 Bedrock calls, 68 cache hits."
+  ]
+}

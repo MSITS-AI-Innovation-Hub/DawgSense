@@ -1,0 +1,29 @@
+[
+  {
+    "id": "E02-S2-seg-0",
+    "statementId": "E02-S2",
+    "startSec": 0,
+    "endSec": 0,
+    "speaker": "Author",
+    "text": "On Friday I started loading the white box truck at about 3:30 PM with help from Marta Okafor.",
+    "confidence": 0.97
+  },
+  {
+    "id": "E02-S2-seg-1",
+    "statementId": "E02-S2",
+    "startSec": 0,
+    "endSec": 0,
+    "speaker": "Author",
+    "text": "We loaded five pallets of copper fittings. Marta operated the forklift while I counted.",
+    "confidence": 0.97
+  },
+  {
+    "id": "E02-S2-seg-2",
+    "statementId": "E02-S2",
+    "startSec": 0,
+    "endSec": 0,
+    "speaker": "Author",
+    "text": "The driver, Hector Lowe, arrived at 5:15 PM and signed the delivery sheet.",
+    "confidence": 0.97
+  }
+]

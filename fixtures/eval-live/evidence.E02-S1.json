@@ -1,0 +1,11 @@
+{
+  "object_key": "ingest/eval-02/E02-S1/E02-S1.mp4",
+  "version_id": "ver-E02S1",
+  "statement_id": "E02-S1",
+  "sha256": "62e8befa26bfdb52a98d63e42e94a48a40d97fa30a35ea9e88cb0fb2c532fd82",
+  "object_lock_retain_until": "2027-11-30T00:00:00.000Z",
+  "scan_result": "clean",
+  "kms_signature": "AQICAHjxampleKmsSignaturePayloadNotReal000",
+  "signature_verified": true,
+  "hashed_at": "2026-11-30T12:00:00.000Z"
+}

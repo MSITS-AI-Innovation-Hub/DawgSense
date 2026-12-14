@@ -1,0 +1,53 @@
+{
+  "transcriptionAccuracy": 0.9851,
+  "diarizationErrorRate": 0.0542,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "falseFlags": 0,
+  "missedInconsistencies": 14,
+  "attributionCoverage": 0.0,
+  "confusionMatrix": [
+    [0, 0, 0],
+    [0, 0, 0],
+    [0, 0, 0]
+  ],
+  "byAudioCondition": [
+    {
+      "condition": "clean",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "condition": "noisy",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "condition": "accented",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "condition": "low_bitrate",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  ],
+  "source": "model",
+  "dataset": "synthetic evaluation set, TTS audio, not DPS data",
+  "scope": "Transcription and diarization only. Synthetic text-to-speech audio. Comparison and claim extraction not evaluated.",
+  "conditionsTested": ["clean", "noisy", "accented", "low_bitrate"],
+  "conditionsNotTested": [],
+  "evaluated": {
+    "transcription": true,
+    "diarization": true,
+    "comparison": false,
+    "attribution": false
+  },
+  "runDate": "2026-12-02"
+}

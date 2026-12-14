@@ -1,0 +1,103 @@
+{
+  "claims": [
+    {
+      "id": "E03-c01",
+      "statement_id": "E03-S1",
+      "segment_id": "E03-S1-seg-1",
+      "category": "location",
+      "text": "level three",
+      "normalized": "level 3",
+      "start_sec": 3.59
+    },
+    {
+      "id": "E03-c02",
+      "statement_id": "E03-S1",
+      "segment_id": "E03-S1-seg-1",
+      "category": "sequence",
+      "text": "I called security first and then I went to look at the damaged car",
+      "normalized": "called security before inspected car",
+      "start_sec": 3.59
+    },
+    {
+      "id": "E03-c03",
+      "statement_id": "E03-S1",
+      "segment_id": "E03-S1-seg-3",
+      "category": "object",
+      "text": "The driver side mirror was broken",
+      "normalized": "driver side mirror broken",
+      "start_sec": 12.85
+    },
+    {
+      "id": "E03-c04",
+      "statement_id": "E03-S1",
+      "segment_id": "E03-S1-seg-3",
+      "category": "object",
+      "text": "a long scratch on the silver sedan",
+      "normalized": "long scratch on silver sedan",
+      "start_sec": 12.85
+    },
+    {
+      "id": "E03-c05",
+      "statement_id": "E03-S1",
+      "segment_id": "E03-S1-seg-3",
+      "category": "person",
+      "text": "A man in a yellow vest",
+      "normalized": "man in yellow vest",
+      "start_sec": 12.85
+    },
+    {
+      "id": "E03-c06",
+      "statement_id": "E03-S1",
+      "segment_id": "E03-S1-seg-5",
+      "category": "person",
+      "text": "Amara told me she saw two teenagers",
+      "normalized": "amara reported two teenagers",
+      "start_sec": 25.58
+    },
+    {
+      "id": "E03-c07",
+      "statement_id": "E03-S2",
+      "segment_id": "E03-S2-seg-1",
+      "category": "location",
+      "text": "level three",
+      "normalized": "level 3",
+      "start_sec": 2.82
+    },
+    {
+      "id": "E03-c08",
+      "statement_id": "E03-S2",
+      "segment_id": "E03-S2-seg-1",
+      "category": "person",
+      "text": "one person running toward the stairwell",
+      "normalized": "one person",
+      "start_sec": 2.82
+    },
+    {
+      "id": "E03-c09",
+      "statement_id": "E03-S2",
+      "segment_id": "E03-S2-seg-3",
+      "category": "sequence",
+      "text": "Jonas Weber went to look at the damaged car first, then he called security",
+      "normalized": "jonas inspected car before called security",
+      "start_sec": 12.08
+    },
+    {
+      "id": "E03-c10",
+      "statement_id": "E03-S2",
+      "segment_id": "E03-S2-seg-5",
+      "category": "object",
+      "text": "a silver sedan",
+      "normalized": "silver sedan",
+      "start_sec": 20.57
+    },
+    {
+      "id": "E03-c11",
+      "statement_id": "E03-S2",
+      "segment_id": "E03-S2-seg-7",
+      "category": "object",
+      "text": "The passenger side mirror was broken",
+      "normalized": "passenger side mirror broken",
+      "start_sec": 24.06
+    }
+  ]
+}

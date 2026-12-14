@@ -1,0 +1,113 @@
+{
+  "source": "model",
+  "dataset": "synthetic evaluation set v1 (not DPS data)",
+  "gold": {
+    "cases": 3,
+    "pairs": {
+      "potential_contradiction": 9,
+      "unrelated": 4,
+      "consistent": 6
+    },
+    "claims": 36
+  },
+  "counts": {
+    "truePositives": 6,
+    "falseFlags": 0,
+    "falseFlagsOnGoldPairs": 0,
+    "falseFlagsUnlabeled": 0,
+    "missedInconsistencies": 3,
+    "goldPairsWithoutAnyFlag": 12,
+    "flags": 7,
+    "truePositivesInclusive": 7,
+    "falseFlagsInclusive": 0,
+    "missedInconsistenciesInclusive": 2
+  },
+  "transcription": {
+    "wer": 1.0,
+    "referenceWords": 0,
+    "meetsDpsTarget": false
+  },
+  "attribution": {
+    "complete": 7,
+    "grounded": 7,
+    "flags": 7,
+    "ungroundedFlagIds": []
+  },
+  "claimRecall": 1.0,
+  "claimRecallByCase": [
+    {
+      "caseId": "eval-02",
+      "claimRecall": 1.0,
+      "claimsFound": 15,
+      "claimsGold": 15
+    },
+    {
+      "caseId": "eval-03",
+      "claimRecall": 1.0,
+      "claimsFound": 11,
+      "claimsGold": 11
+    },
+    {
+      "caseId": "eval-04",
+      "claimRecall": 1.0,
+      "claimsFound": 10,
+      "claimsGold": 10
+    }
+  ],
+  "recallContradictionOnly": {
+    "precision": 1.0,
+    "recall": 0.6667,
+    "f1": 0.8,
+    "truePositives": 6,
+    "falseFlags": 0,
+    "missed": 3
+  },
+  "recallIncludingNeedsReview": {
+    "precision": 1.0,
+    "recall": 0.7778,
+    "f1": 0.875,
+    "truePositives": 7,
+    "falseFlags": 0,
+    "missed": 2
+  },
+  "confusionMatrixAxes": "rows are predicted, columns are actual, order: consistent, potential_contradiction, unrelated",
+  "missed": [
+    {
+      "pairId": "E02-P01",
+      "gold": "potential_contradiction",
+      "predicted": "needs_review",
+      "note": "Three pallets versus five pallets, same load.",
+      "caseId": "eval-02"
+    },
+    {
+      "pairId": "E03-P01",
+      "gold": "potential_contradiction",
+      "predicted": null,
+      "note": "Called security first versus looked at the car first. Same person, opposite order.",
+      "caseId": "eval-03"
+    },
+    {
+      "pairId": "E03-P02",
+      "gold": "potential_contradiction",
+      "predicted": null,
+      "note": "Driver side mirror versus passenger side mirror.",
+      "caseId": "eval-03"
+    }
+  ],
+  "falseFlagsOnGold": [],
+  "unmatchedFlags": [],
+  "notes": [
+    "Unmatched contradiction flags count as false flags until a human adjudicates them. The gold set is not exhaustive.",
+    "Primary precision/recall/F1 use possible contradiction only. Inclusive metrics also count needs_review as a positive prediction.",
+    "Claim recall uses statement-matched span overlap at threshold 0.5 (same rule as flag alignment).",
+    "All numbers describe synthetic data. They are not evidence about performance on real DPS material."
+  ],
+  "warnings": [
+    "eval-02: no predicted transcript for E02-S1, skipped for WER and DER",
+    "eval-03: no predicted transcript for E03-S1, skipped for WER and DER",
+    "eval-03: no predicted transcript for E03-S2, skipped for WER and DER",
+    "eval-04: no predicted transcript for E04-S1, skipped for WER and DER",
+    "Transcription not evaluated (no predicted transcripts). transcriptionAccuracy is reported as 0.",
+    "Diarization not evaluated. diarizationErrorRate is reported as 1."
+  ]
+}

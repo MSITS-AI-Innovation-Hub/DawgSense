@@ -1,0 +1,29 @@
+[
+  {
+    "id": "E01-S3-seg-0",
+    "statementId": "E01-S3",
+    "startSec": 0,
+    "endSec": 0,
+    "speaker": "Author",
+    "text": "On Tuesday evening I sat on my porch on Mill Road from about 9:45 PM until 11:00 PM.",
+    "confidence": 0.97
+  },
+  {
+    "id": "E01-S3-seg-1",
+    "statementId": "E01-S3",
+    "startSec": 0,
+    "endSec": 0,
+    "speaker": "Author",
+    "text": "A little after ten o'clock I saw Eli Navarro walking quickly toward the pharmacy carrying a bag.",
+    "confidence": 0.97
+  },
+  {
+    "id": "E01-S3-seg-2",
+    "statementId": "E01-S3",
+    "startSec": 0,
+    "endSec": 0,
+    "speaker": "Author",
+    "text": "Later I heard a door slam and a car drove away.",
+    "confidence": 0.97
+  }
+]
